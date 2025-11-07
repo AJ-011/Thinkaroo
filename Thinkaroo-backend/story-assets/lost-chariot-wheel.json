@@ -1,0 +1,7984 @@
+{
+  "title": "The Lost Chariot Wheel",
+  "voiceId": "Joanna",
+  "engine": "neural",
+  "generatedAt": "2025-11-06T21:36:40.344Z",
+  "text": "The morning sun painted the valley in shades of gold and rose. The tiny town of Chariotville shimmered awake-birds chattered in the neem trees, children's laughter echoed across the fields, and in a small courtyard near the edge of the woods, two best friends were busy building something magnificent.\n\"Hold it steady, AJ!\" called out K, tightening a wooden wheel onto the chariot's axle. The chariot was a patchwork of wood and color-one wheel painted blue, the other red, the seat wrapped in old fabric, the flag fluttering in the breeze.\nAJ's eyes gleamed. \"This is it, K! The Great Play-Off Race! The biggest race in all of Chariotville. We're going to win for sure!\"\nK smiled, the calm to AJ's storm. \"Winning's fun,\" he said, \"but focus is what takes us far.\"\nAJ laughed. \"You always say that! Let's just roll!\"\nThe two raced the chariot to the starting hill, laughter tumbling down the slope with them. But just as they reached the top-clunk!-the right wheel wobbled loose, spun wildly, and rolled down the other side of the hill, bouncing faster and faster until it disappeared into the dense forest.\n\"Oh no!\" AJ cried. \"Our wheel! It's gone!\"\nK crouched down, looking at the trail of crushed grass. \"Maybe the forest will show us where it rolled,\" he said gently.\nAJ kicked a pebble. \"But the race starts soon! We can't win now.\"\nK stood up and brushed the dust off his knees. \"Maybe the forest has something better than winning waiting for us.\"\nAnd so, with the sun climbing higher, they began their walk into the woods.\n\nThe forest greeted them with whispering leaves and dappled light. The air smelled of damp earth and wildflowers. But AJ's feet tapped impatiently.\n\"Do you see the wheel yet? Maybe it rolled farther in.\"\nK stopped and looked around. \"Slow down. Look closer.\"\nAJ squinted at the trees but soon got distracted. \"Whoa, look! A shiny pebble!\"\nHe bent down, pocketing it. Then a bright blue butterfly danced past his nose. \"Hey, wait! I'll catch it!\"\nK smiled patiently. \"AJ, what are you really chasing?\"\n\"The butterfly!\"\n\"Are you sure?\" K asked with a knowing grin. \"Or is your mind chasing everything except what we came for?\"\nAJ frowned but said nothing. They walked deeper until they heard a faint tack-tack-tack sound.\n\nUnder a tall sal tree, a tiny squirrel was busy stacking acorns into a perfect little tower.\n\"Why are you stacking them so slowly?\" AJ asked. \"You could be done in no time!\"\nThe squirrel didn't look up. \"If I rush,\" he said softly, \"the pile falls. Focus keeps it steady.\"\nAJ puffed his chest. \"I can do it faster!\" He scooped a handful of acorns and plopped them onto the pile-crash! The tower tumbled down.\nThe squirrel giggled, handing AJ an acorn. \"Try again.\"\nThis time, AJ took a deep breath. He stacked one acorn. Then another. Then another. Slowly. Carefully. When the tenth acorn balanced perfectly, he grinned. \"Hey! I did it!\"\nK nodded. \"See? When your mind is steady, your hands are too.\"\nAJ blinked. \"That... felt nice.\"\n\nFurther ahead, the trees opened to reveal a sparkling stream. It twisted and glimmered under the sunlight, murmuring over pebbles. AJ knelt beside it and frowned. \"How will we cross? These rocks are in the way.\"\nK pointed. \"Watch the stream.\"\nAJ watched as the water curled gently around stones, gliding around every block in its way.\n\"It doesn't fight,\" he said. \"It flows.\"\nAJ poked the water with a stick. \"So... when things get stuck, I should flow around too?\"\nK smiled. \"Exactly. Focus isn't just staying still-it's also knowing how to move calmly.\"\nThey built a small bridge of branches and stepped across, feeling the cool mist touch their faces.\n\nBy the time they reached the old oak tree, golden light filtered through the leaves. There, tangled in vines, was the runaway wheel!\n\"There it is!\" AJ shouted, running forward. He pulled hard, but the vines held tight. \"Ugh! It won't move!\"\nK crouched down. \"Remember the squirrel?\"\nAJ stopped tugging. He took a slow breath and began to untangle the vines one by one. Twisting, loosening, freeing each knot carefully. Finally, with one last pull, the wheel popped free.\n\"We got it!\" AJ beamed.\nK nodded, eyes twinkling. \"Not just the wheel, AJ. You found your focus.\"\n\nThey carried the wheel back to the hill as the sun dipped low, painting the world orange and gold. Most kids had already finished racing. The field was quiet except for the soft rustle of wind.\n\"We missed the race,\" AJ sighed.\nK put the wheel back in place, tightened the bolt, and said, \"Then let's ride our own.\"\nAnd together, they climbed aboard their repaired chariot.\nThey pushed off the hill-and rolled.\nDown, down, down, wind whooshing past, laughter echoing across the valley. The chariot's wheels hummed in perfect rhythm. The world blurred, but AJ's mind stayed still.\nFor the first time, he wasn't thinking about winning. He was simply being there-feeling the air, the road, the joy of balance.\nAt the bottom of the hill, they skidded to a gentle stop. AJ was smiling so wide it hurt.\n\"You know what, K?\" he said, breathless. \"We didn't win the race... but I think I found something better.\"\nK leaned back, his eyes calm and kind. \"Your focus?\"\nAJ nodded. \"Yeah. My focus. And maybe my patience too.\"\nK laughed softly. \"Then you've already won.\"\nAbove them, the sun set behind the forest they had journeyed through-the squirrel, the stream, the oak tree all glowing in the last light. And somewhere deep inside AJ's heart, a small golden wheel began to spin-not on the chariot, but in his mind.\nIt was the wheel of focus, steady and strong.\nAnd that night, as stars sprinkled the sky, AJ whispered before sleep, \"Tomorrow, I'll build again. But this time, I'll go slow.\"",
+  "durationMs": 382776,
+  "chunkCount": 2,
+  "cues": [
+    {
+      "time": 0,
+      "type": "sentence",
+      "start": 0,
+      "end": 62,
+      "value": "The morning sun painted the valley in shades of gold and rose."
+    },
+    {
+      "time": 125,
+      "type": "word",
+      "start": 0,
+      "end": 3,
+      "value": "The"
+    },
+    {
+      "time": 237,
+      "type": "word",
+      "start": 4,
+      "end": 11,
+      "value": "morning"
+    },
+    {
+      "time": 575,
+      "type": "word",
+      "start": 12,
+      "end": 15,
+      "value": "sun"
+    },
+    {
+      "time": 750,
+      "type": "word",
+      "start": 16,
+      "end": 23,
+      "value": "painted"
+    },
+    {
+      "time": 1150,
+      "type": "word",
+      "start": 24,
+      "end": 27,
+      "value": "the"
+    },
+    {
+      "time": 1250,
+      "type": "word",
+      "start": 28,
+      "end": 34,
+      "value": "valley"
+    },
+    {
+      "time": 1587,
+      "type": "word",
+      "start": 35,
+      "end": 37,
+      "value": "in"
+    },
+    {
+      "time": 1762,
+      "type": "word",
+      "start": 38,
+      "end": 44,
+      "value": "shades"
+    },
+    {
+      "time": 2125,
+      "type": "word",
+      "start": 45,
+      "end": 47,
+      "value": "of"
+    },
+    {
+      "time": 2237,
+      "type": "word",
+      "start": 48,
+      "end": 52,
+      "value": "gold"
+    },
+    {
+      "time": 2512,
+      "type": "word",
+      "start": 53,
+      "end": 56,
+      "value": "and"
+    },
+    {
+      "time": 2637,
+      "type": "word",
+      "start": 57,
+      "end": 61,
+      "value": "rose"
+    },
+    {
+      "time": 3580,
+      "type": "sentence",
+      "start": 63,
+      "end": 301,
+      "value": "The tiny town of Chariotville shimmered awake-birds chattered in the neem trees, children's laughter echoed across the fields, and in a small courtyard near the edge of the woods, two best friends were busy building something magnificent."
+    },
+    {
+      "time": 3705,
+      "type": "word",
+      "start": 63,
+      "end": 66,
+      "value": "The"
+    },
+    {
+      "time": 3817,
+      "type": "word",
+      "start": 67,
+      "end": 71,
+      "value": "tiny"
+    },
+    {
+      "time": 4180,
+      "type": "word",
+      "start": 72,
+      "end": 76,
+      "value": "town"
+    },
+    {
+      "time": 4392,
+      "type": "word",
+      "start": 77,
+      "end": 79,
+      "value": "of"
+    },
+    {
+      "time": 4517,
+      "type": "word",
+      "start": 80,
+      "end": 92,
+      "value": "Chariotville"
+    },
+    {
+      "time": 5142,
+      "type": "word",
+      "start": 93,
+      "end": 102,
+      "value": "shimmered"
+    },
+    {
+      "time": 5517,
+      "type": "word",
+      "start": 103,
+      "end": 114,
+      "value": "awake-birds"
+    },
+    {
+      "time": 6217,
+      "type": "word",
+      "start": 115,
+      "end": 124,
+      "value": "chattered"
+    },
+    {
+      "time": 6530,
+      "type": "word",
+      "start": 125,
+      "end": 127,
+      "value": "in"
+    },
+    {
+      "time": 6642,
+      "type": "word",
+      "start": 128,
+      "end": 131,
+      "value": "the"
+    },
+    {
+      "time": 6767,
+      "type": "word",
+      "start": 132,
+      "end": 136,
+      "value": "neem"
+    },
+    {
+      "time": 7017,
+      "type": "word",
+      "start": 137,
+      "end": 142,
+      "value": "trees"
+    },
+    {
+      "time": 7642,
+      "type": "word",
+      "start": 144,
+      "end": 154,
+      "value": "children's"
+    },
+    {
+      "time": 8142,
+      "type": "word",
+      "start": 155,
+      "end": 163,
+      "value": "laughter"
+    },
+    {
+      "time": 8617,
+      "type": "word",
+      "start": 164,
+      "end": 170,
+      "value": "echoed"
+    },
+    {
+      "time": 8892,
+      "type": "word",
+      "start": 171,
+      "end": 177,
+      "value": "across"
+    },
+    {
+      "time": 9205,
+      "type": "word",
+      "start": 178,
+      "end": 181,
+      "value": "the"
+    },
+    {
+      "time": 9330,
+      "type": "word",
+      "start": 182,
+      "end": 188,
+      "value": "fields"
+    },
+    {
+      "time": 9980,
+      "type": "word",
+      "start": 190,
+      "end": 193,
+      "value": "and"
+    },
+    {
+      "time": 10267,
+      "type": "word",
+      "start": 194,
+      "end": 196,
+      "value": "in"
+    },
+    {
+      "time": 10392,
+      "type": "word",
+      "start": 197,
+      "end": 198,
+      "value": "a"
+    },
+    {
+      "time": 10455,
+      "type": "word",
+      "start": 199,
+      "end": 204,
+      "value": "small"
+    },
+    {
+      "time": 10767,
+      "type": "word",
+      "start": 205,
+      "end": 214,
+      "value": "courtyard"
+    },
+    {
+      "time": 11330,
+      "type": "word",
+      "start": 215,
+      "end": 219,
+      "value": "near"
+    },
+    {
+      "time": 11530,
+      "type": "word",
+      "start": 220,
+      "end": 223,
+      "value": "the"
+    },
+    {
+      "time": 11680,
+      "type": "word",
+      "start": 224,
+      "end": 228,
+      "value": "edge"
+    },
+    {
+      "time": 11917,
+      "type": "word",
+      "start": 229,
+      "end": 231,
+      "value": "of"
+    },
+    {
+      "time": 12005,
+      "type": "word",
+      "start": 232,
+      "end": 235,
+      "value": "the"
+    },
+    {
+      "time": 12080,
+      "type": "word",
+      "start": 236,
+      "end": 241,
+      "value": "woods"
+    },
+    {
+      "time": 12530,
+      "type": "word",
+      "start": 243,
+      "end": 246,
+      "value": "two"
+    },
+    {
+      "time": 12855,
+      "type": "word",
+      "start": 247,
+      "end": 251,
+      "value": "best"
+    },
+    {
+      "time": 13155,
+      "type": "word",
+      "start": 252,
+      "end": 259,
+      "value": "friends"
+    },
+    {
+      "time": 13455,
+      "type": "word",
+      "start": 260,
+      "end": 264,
+      "value": "were"
+    },
+    {
+      "time": 13580,
+      "type": "word",
+      "start": 265,
+      "end": 269,
+      "value": "busy"
+    },
+    {
+      "time": 13867,
+      "type": "word",
+      "start": 270,
+      "end": 278,
+      "value": "building"
+    },
+    {
+      "time": 14292,
+      "type": "word",
+      "start": 279,
+      "end": 288,
+      "value": "something"
+    },
+    {
+      "time": 14605,
+      "type": "word",
+      "start": 289,
+      "end": 300,
+      "value": "magnificent"
+    },
+    {
+      "time": 15847,
+      "type": "sentence",
+      "start": 303,
+      "end": 322,
+      "value": "Hold it steady, AJ!"
+    },
+    {
+      "time": 15972,
+      "type": "word",
+      "start": 303,
+      "end": 307,
+      "value": "Hold"
+    },
+    {
+      "time": 16160,
+      "type": "word",
+      "start": 308,
+      "end": 310,
+      "value": "it"
+    },
+    {
+      "time": 16297,
+      "type": "word",
+      "start": 311,
+      "end": 317,
+      "value": "steady"
+    },
+    {
+      "time": 16910,
+      "type": "word",
+      "start": 319,
+      "end": 321,
+      "value": "AJ"
+    },
+    {
+      "time": 18015,
+      "type": "sentence",
+      "start": 324,
+      "end": 388,
+      "value": "called out K, tightening a wooden wheel onto the chariot's axle."
+    },
+    {
+      "time": 18140,
+      "type": "word",
+      "start": 324,
+      "end": 330,
+      "value": "called"
+    },
+    {
+      "time": 18390,
+      "type": "word",
+      "start": 331,
+      "end": 334,
+      "value": "out"
+    },
+    {
+      "time": 18577,
+      "type": "word",
+      "start": 335,
+      "end": 336,
+      "value": "K"
+    },
+    {
+      "time": 19052,
+      "type": "word",
+      "start": 338,
+      "end": 348,
+      "value": "tightening"
+    },
+    {
+      "time": 19640,
+      "type": "word",
+      "start": 349,
+      "end": 350,
+      "value": "a"
+    },
+    {
+      "time": 19727,
+      "type": "word",
+      "start": 351,
+      "end": 357,
+      "value": "wooden"
+    },
+    {
+      "time": 19952,
+      "type": "word",
+      "start": 358,
+      "end": 363,
+      "value": "wheel"
+    },
+    {
+      "time": 20202,
+      "type": "word",
+      "start": 364,
+      "end": 368,
+      "value": "onto"
+    },
+    {
+      "time": 20452,
+      "type": "word",
+      "start": 369,
+      "end": 372,
+      "value": "the"
+    },
+    {
+      "time": 20577,
+      "type": "word",
+      "start": 373,
+      "end": 382,
+      "value": "chariot's"
+    },
+    {
+      "time": 21140,
+      "type": "word",
+      "start": 383,
+      "end": 387,
+      "value": "axle"
+    },
+    {
+      "time": 22020,
+      "type": "sentence",
+      "start": 389,
+      "end": 540,
+      "value": "The chariot was a patchwork of wood and color-one wheel painted blue, the other red, the seat wrapped in old fabric, the flag fluttering in the breeze."
+    },
+    {
+      "time": 22082,
+      "type": "word",
+      "start": 389,
+      "end": 392,
+      "value": "The"
+    },
+    {
+      "time": 22257,
+      "type": "word",
+      "start": 393,
+      "end": 400,
+      "value": "chariot"
+    },
+    {
+      "time": 22645,
+      "type": "word",
+      "start": 401,
+      "end": 404,
+      "value": "was"
+    },
+    {
+      "time": 22832,
+      "type": "word",
+      "start": 405,
+      "end": 406,
+      "value": "a"
+    },
+    {
+      "time": 22932,
+      "type": "word",
+      "start": 407,
+      "end": 416,
+      "value": "patchwork"
+    },
+    {
+      "time": 23395,
+      "type": "word",
+      "start": 417,
+      "end": 419,
+      "value": "of"
+    },
+    {
+      "time": 23582,
+      "type": "word",
+      "start": 420,
+      "end": 424,
+      "value": "wood"
+    },
+    {
+      "time": 23745,
+      "type": "word",
+      "start": 425,
+      "end": 428,
+      "value": "and"
+    },
+    {
+      "time": 23895,
+      "type": "word",
+      "start": 429,
+      "end": 438,
+      "value": "color-one"
+    },
+    {
+      "time": 24395,
+      "type": "word",
+      "start": 439,
+      "end": 444,
+      "value": "wheel"
+    },
+    {
+      "time": 24582,
+      "type": "word",
+      "start": 445,
+      "end": 452,
+      "value": "painted"
+    },
+    {
+      "time": 24970,
+      "type": "word",
+      "start": 453,
+      "end": 457,
+      "value": "blue"
+    },
+    {
+      "time": 25332,
+      "type": "word",
+      "start": 459,
+      "end": 462,
+      "value": "the"
+    },
+    {
+      "time": 25520,
+      "type": "word",
+      "start": 463,
+      "end": 468,
+      "value": "other"
+    },
+    {
+      "time": 25745,
+      "type": "word",
+      "start": 469,
+      "end": 472,
+      "value": "red"
+    },
+    {
+      "time": 26270,
+      "type": "word",
+      "start": 474,
+      "end": 477,
+      "value": "the"
+    },
+    {
+      "time": 26432,
+      "type": "word",
+      "start": 478,
+      "end": 482,
+      "value": "seat"
+    },
+    {
+      "time": 26645,
+      "type": "word",
+      "start": 483,
+      "end": 490,
+      "value": "wrapped"
+    },
+    {
+      "time": 26957,
+      "type": "word",
+      "start": 491,
+      "end": 493,
+      "value": "in"
+    },
+    {
+      "time": 27120,
+      "type": "word",
+      "start": 494,
+      "end": 497,
+      "value": "old"
+    },
+    {
+      "time": 27282,
+      "type": "word",
+      "start": 498,
+      "end": 504,
+      "value": "fabric"
+    },
+    {
+      "time": 27870,
+      "type": "word",
+      "start": 506,
+      "end": 509,
+      "value": "the"
+    },
+    {
+      "time": 28145,
+      "type": "word",
+      "start": 510,
+      "end": 514,
+      "value": "flag"
+    },
+    {
+      "time": 28457,
+      "type": "word",
+      "start": 515,
+      "end": 525,
+      "value": "fluttering"
+    },
+    {
+      "time": 28957,
+      "type": "word",
+      "start": 526,
+      "end": 528,
+      "value": "in"
+    },
+    {
+      "time": 29020,
+      "type": "word",
+      "start": 529,
+      "end": 532,
+      "value": "the"
+    },
+    {
+      "time": 29145,
+      "type": "word",
+      "start": 533,
+      "end": 539,
+      "value": "breeze"
+    },
+    {
+      "time": 30087,
+      "type": "sentence",
+      "start": 541,
+      "end": 559,
+      "value": "AJ's eyes gleamed."
+    },
+    {
+      "time": 30275,
+      "type": "word",
+      "start": 541,
+      "end": 545,
+      "value": "AJ's"
+    },
+    {
+      "time": 30712,
+      "type": "word",
+      "start": 546,
+      "end": 550,
+      "value": "eyes"
+    },
+    {
+      "time": 30962,
+      "type": "word",
+      "start": 551,
+      "end": 558,
+      "value": "gleamed"
+    },
+    {
+      "time": 31905,
+      "type": "sentence",
+      "start": 561,
+      "end": 575,
+      "value": "This is it, K!"
+    },
+    {
+      "time": 32030,
+      "type": "word",
+      "start": 561,
+      "end": 565,
+      "value": "This"
+    },
+    {
+      "time": 32280,
+      "type": "word",
+      "start": 566,
+      "end": 568,
+      "value": "is"
+    },
+    {
+      "time": 32467,
+      "type": "word",
+      "start": 569,
+      "end": 571,
+      "value": "it"
+    },
+    {
+      "time": 32655,
+      "type": "word",
+      "start": 573,
+      "end": 574,
+      "value": "K"
+    },
+    {
+      "time": 33760,
+      "type": "sentence",
+      "start": 576,
+      "end": 600,
+      "value": "The Great Play-Off Race!"
+    },
+    {
+      "time": 33885,
+      "type": "word",
+      "start": 576,
+      "end": 579,
+      "value": "The"
+    },
+    {
+      "time": 33960,
+      "type": "word",
+      "start": 580,
+      "end": 585,
+      "value": "Great"
+    },
+    {
+      "time": 34260,
+      "type": "word",
+      "start": 586,
+      "end": 594,
+      "value": "Play-Off"
+    },
+    {
+      "time": 34760,
+      "type": "word",
+      "start": 595,
+      "end": 599,
+      "value": "Race"
+    },
+    {
+      "time": 35577,
+      "type": "sentence",
+      "start": 601,
+      "end": 641,
+      "value": "The biggest race in all of Chariotville."
+    },
+    {
+      "time": 35702,
+      "type": "word",
+      "start": 601,
+      "end": 604,
+      "value": "The"
+    },
+    {
+      "time": 35777,
+      "type": "word",
+      "start": 605,
+      "end": 612,
+      "value": "biggest"
+    },
+    {
+      "time": 36152,
+      "type": "word",
+      "start": 613,
+      "end": 617,
+      "value": "race"
+    },
+    {
+      "time": 36415,
+      "type": "word",
+      "start": 618,
+      "end": 620,
+      "value": "in"
+    },
+    {
+      "time": 36577,
+      "type": "word",
+      "start": 621,
+      "end": 624,
+      "value": "all"
+    },
+    {
+      "time": 36765,
+      "type": "word",
+      "start": 625,
+      "end": 627,
+      "value": "of"
+    },
+    {
+      "time": 36890,
+      "type": "word",
+      "start": 628,
+      "end": 640,
+      "value": "Chariotville"
+    },
+    {
+      "time": 38057,
+      "type": "sentence",
+      "start": 642,
+      "end": 670,
+      "value": "We're going to win for sure!"
+    },
+    {
+      "time": 38182,
+      "type": "word",
+      "start": 642,
+      "end": 647,
+      "value": "We're"
+    },
+    {
+      "time": 38307,
+      "type": "word",
+      "start": 648,
+      "end": 653,
+      "value": "going"
+    },
+    {
+      "time": 38632,
+      "type": "word",
+      "start": 654,
+      "end": 656,
+      "value": "to"
+    },
+    {
+      "time": 38682,
+      "type": "word",
+      "start": 657,
+      "end": 660,
+      "value": "win"
+    },
+    {
+      "time": 38932,
+      "type": "word",
+      "start": 661,
+      "end": 664,
+      "value": "for"
+    },
+    {
+      "time": 39095,
+      "type": "word",
+      "start": 665,
+      "end": 669,
+      "value": "sure"
+    },
+    {
+      "time": 39987,
+      "type": "sentence",
+      "start": 672,
+      "end": 705,
+      "value": "K smiled, the calm to AJ's storm."
+    },
+    {
+      "time": 40087,
+      "type": "word",
+      "start": 672,
+      "end": 673,
+      "value": "K"
+    },
+    {
+      "time": 40300,
+      "type": "word",
+      "start": 674,
+      "end": 680,
+      "value": "smiled"
+    },
+    {
+      "time": 40987,
+      "type": "word",
+      "start": 682,
+      "end": 685,
+      "value": "the"
+    },
+    {
+      "time": 41112,
+      "type": "word",
+      "start": 686,
+      "end": 690,
+      "value": "calm"
+    },
+    {
+      "time": 41362,
+      "type": "word",
+      "start": 691,
+      "end": 693,
+      "value": "to"
+    },
+    {
+      "time": 41550,
+      "type": "word",
+      "start": 694,
+      "end": 698,
+      "value": "AJ's"
+    },
+    {
+      "time": 41925,
+      "type": "word",
+      "start": 699,
+      "end": 704,
+      "value": "storm"
+    },
+    {
+      "time": 42880,
+      "type": "sentence",
+      "start": 707,
+      "end": 764,
+      "value": "Winning's fun,\" he said, \"but focus is what takes us far."
+    },
+    {
+      "time": 43005,
+      "type": "word",
+      "start": 707,
+      "end": 716,
+      "value": "Winning's"
+    },
+    {
+      "time": 43330,
+      "type": "word",
+      "start": 717,
+      "end": 720,
+      "value": "fun"
+    },
+    {
+      "time": 43767,
+      "type": "word",
+      "start": 723,
+      "end": 725,
+      "value": "he"
+    },
+    {
+      "time": 43942,
+      "type": "word",
+      "start": 726,
+      "end": 730,
+      "value": "said"
+    },
+    {
+      "time": 44342,
+      "type": "word",
+      "start": 733,
+      "end": 736,
+      "value": "but"
+    },
+    {
+      "time": 44505,
+      "type": "word",
+      "start": 737,
+      "end": 742,
+      "value": "focus"
+    },
+    {
+      "time": 44967,
+      "type": "word",
+      "start": 743,
+      "end": 745,
+      "value": "is"
+    },
+    {
+      "time": 45142,
+      "type": "word",
+      "start": 746,
+      "end": 750,
+      "value": "what"
+    },
+    {
+      "time": 45305,
+      "type": "word",
+      "start": 751,
+      "end": 756,
+      "value": "takes"
+    },
+    {
+      "time": 45630,
+      "type": "word",
+      "start": 757,
+      "end": 759,
+      "value": "us"
+    },
+    {
+      "time": 45767,
+      "type": "word",
+      "start": 760,
+      "end": 763,
+      "value": "far"
+    },
+    {
+      "time": 46610,
+      "type": "sentence",
+      "start": 766,
+      "end": 777,
+      "value": "AJ laughed."
+    },
+    {
+      "time": 46797,
+      "type": "word",
+      "start": 766,
+      "end": 768,
+      "value": "AJ"
+    },
+    {
+      "time": 47172,
+      "type": "word",
+      "start": 769,
+      "end": 776,
+      "value": "laughed"
+    },
+    {
+      "time": 48090,
+      "type": "sentence",
+      "start": 779,
+      "end": 799,
+      "value": "You always say that!"
+    },
+    {
+      "time": 48215,
+      "type": "word",
+      "start": 779,
+      "end": 782,
+      "value": "You"
+    },
+    {
+      "time": 48390,
+      "type": "word",
+      "start": 783,
+      "end": 789,
+      "value": "always"
+    },
+    {
+      "time": 48802,
+      "type": "word",
+      "start": 790,
+      "end": 793,
+      "value": "say"
+    },
+    {
+      "time": 49027,
+      "type": "word",
+      "start": 794,
+      "end": 798,
+      "value": "that"
+    },
+    {
+      "time": 49832,
+      "type": "sentence",
+      "start": 800,
+      "end": 816,
+      "value": "Let's just roll!"
+    },
+    {
+      "time": 49957,
+      "type": "word",
+      "start": 800,
+      "end": 805,
+      "value": "Let's"
+    },
+    {
+      "time": 50207,
+      "type": "word",
+      "start": 806,
+      "end": 810,
+      "value": "just"
+    },
+    {
+      "time": 50545,
+      "type": "word",
+      "start": 811,
+      "end": 815,
+      "value": "roll"
+    },
+    {
+      "time": 51362,
+      "type": "sentence",
+      "start": 818,
+      "end": 909,
+      "value": "The two raced the chariot to the starting hill, laughter tumbling down the slope with them."
+    },
+    {
+      "time": 51425,
+      "type": "word",
+      "start": 818,
+      "end": 821,
+      "value": "The"
+    },
+    {
+      "time": 51600,
+      "type": "word",
+      "start": 822,
+      "end": 825,
+      "value": "two"
+    },
+    {
+      "time": 51812,
+      "type": "word",
+      "start": 826,
+      "end": 831,
+      "value": "raced"
+    },
+    {
+      "time": 52050,
+      "type": "word",
+      "start": 832,
+      "end": 835,
+      "value": "the"
+    },
+    {
+      "time": 52200,
+      "type": "word",
+      "start": 836,
+      "end": 843,
+      "value": "chariot"
+    },
+    {
+      "time": 52612,
+      "type": "word",
+      "start": 844,
+      "end": 846,
+      "value": "to"
+    },
+    {
+      "time": 52737,
+      "type": "word",
+      "start": 847,
+      "end": 850,
+      "value": "the"
+    },
+    {
+      "time": 52875,
+      "type": "word",
+      "start": 851,
+      "end": 859,
+      "value": "starting"
+    },
+    {
+      "time": 53237,
+      "type": "word",
+      "start": 860,
+      "end": 864,
+      "value": "hill"
+    },
+    {
+      "time": 53637,
+      "type": "word",
+      "start": 866,
+      "end": 874,
+      "value": "laughter"
+    },
+    {
+      "time": 54250,
+      "type": "word",
+      "start": 875,
+      "end": 883,
+      "value": "tumbling"
+    },
+    {
+      "time": 54675,
+      "type": "word",
+      "start": 884,
+      "end": 888,
+      "value": "down"
+    },
+    {
+      "time": 54862,
+      "type": "word",
+      "start": 889,
+      "end": 892,
+      "value": "the"
+    },
+    {
+      "time": 54950,
+      "type": "word",
+      "start": 893,
+      "end": 898,
+      "value": "slope"
+    },
+    {
+      "time": 55250,
+      "type": "word",
+      "start": 899,
+      "end": 903,
+      "value": "with"
+    },
+    {
+      "time": 55400,
+      "type": "word",
+      "start": 904,
+      "end": 908,
+      "value": "them"
+    },
+    {
+      "time": 56155,
+      "type": "sentence",
+      "start": 910,
+      "end": 949,
+      "value": "But just as they reached the top-clunk!"
+    },
+    {
+      "time": 56217,
+      "type": "word",
+      "start": 910,
+      "end": 913,
+      "value": "But"
+    },
+    {
+      "time": 56405,
+      "type": "word",
+      "start": 914,
+      "end": 918,
+      "value": "just"
+    },
+    {
+      "time": 56655,
+      "type": "word",
+      "start": 919,
+      "end": 921,
+      "value": "as"
+    },
+    {
+      "time": 56780,
+      "type": "word",
+      "start": 922,
+      "end": 926,
+      "value": "they"
+    },
+    {
+      "time": 56905,
+      "type": "word",
+      "start": 927,
+      "end": 934,
+      "value": "reached"
+    },
+    {
+      "time": 57280,
+      "type": "word",
+      "start": 935,
+      "end": 938,
+      "value": "the"
+    },
+    {
+      "time": 57405,
+      "type": "word",
+      "start": 939,
+      "end": 948,
+      "value": "top-clunk"
+    },
+    {
+      "time": 58510,
+      "type": "sentence",
+      "start": 949,
+      "end": 1108,
+      "value": "-the right wheel wobbled loose, spun wildly, and rolled down the other side of the hill, bouncing faster and faster until it disappeared into the dense forest."
+    },
+    {
+      "time": 58635,
+      "type": "word",
+      "start": 949,
+      "end": 953,
+      "value": "-the"
+    },
+    {
+      "time": 58747,
+      "type": "word",
+      "start": 954,
+      "end": 959,
+      "value": "right"
+    },
+    {
+      "time": 58960,
+      "type": "word",
+      "start": 960,
+      "end": 965,
+      "value": "wheel"
+    },
+    {
+      "time": 59135,
+      "type": "word",
+      "start": 966,
+      "end": 973,
+      "value": "wobbled"
+    },
+    {
+      "time": 59572,
+      "type": "word",
+      "start": 974,
+      "end": 979,
+      "value": "loose"
+    },
+    {
+      "time": 60072,
+      "type": "word",
+      "start": 981,
+      "end": 985,
+      "value": "spun"
+    },
+    {
+      "time": 60447,
+      "type": "word",
+      "start": 986,
+      "end": 992,
+      "value": "wildly"
+    },
+    {
+      "time": 61060,
+      "type": "word",
+      "start": 994,
+      "end": 997,
+      "value": "and"
+    },
+    {
+      "time": 61297,
+      "type": "word",
+      "start": 998,
+      "end": 1004,
+      "value": "rolled"
+    },
+    {
+      "time": 61572,
+      "type": "word",
+      "start": 1005,
+      "end": 1009,
+      "value": "down"
+    },
+    {
+      "time": 61722,
+      "type": "word",
+      "start": 1010,
+      "end": 1013,
+      "value": "the"
+    },
+    {
+      "time": 61885,
+      "type": "word",
+      "start": 1014,
+      "end": 1019,
+      "value": "other"
+    },
+    {
+      "time": 62097,
+      "type": "word",
+      "start": 1020,
+      "end": 1024,
+      "value": "side"
+    },
+    {
+      "time": 62335,
+      "type": "word",
+      "start": 1025,
+      "end": 1027,
+      "value": "of"
+    },
+    {
+      "time": 62397,
+      "type": "word",
+      "start": 1028,
+      "end": 1031,
+      "value": "the"
+    },
+    {
+      "time": 62510,
+      "type": "word",
+      "start": 1032,
+      "end": 1036,
+      "value": "hill"
+    },
+    {
+      "time": 63010,
+      "type": "word",
+      "start": 1038,
+      "end": 1046,
+      "value": "bouncing"
+    },
+    {
+      "time": 63585,
+      "type": "word",
+      "start": 1047,
+      "end": 1053,
+      "value": "faster"
+    },
+    {
+      "time": 64072,
+      "type": "word",
+      "start": 1054,
+      "end": 1057,
+      "value": "and"
+    },
+    {
+      "time": 64160,
+      "type": "word",
+      "start": 1058,
+      "end": 1064,
+      "value": "faster"
+    },
+    {
+      "time": 64635,
+      "type": "word",
+      "start": 1065,
+      "end": 1070,
+      "value": "until"
+    },
+    {
+      "time": 64947,
+      "type": "word",
+      "start": 1071,
+      "end": 1073,
+      "value": "it"
+    },
+    {
+      "time": 65010,
+      "type": "word",
+      "start": 1074,
+      "end": 1085,
+      "value": "disappeared"
+    },
+    {
+      "time": 65635,
+      "type": "word",
+      "start": 1086,
+      "end": 1090,
+      "value": "into"
+    },
+    {
+      "time": 65835,
+      "type": "word",
+      "start": 1091,
+      "end": 1094,
+      "value": "the"
+    },
+    {
+      "time": 65947,
+      "type": "word",
+      "start": 1095,
+      "end": 1100,
+      "value": "dense"
+    },
+    {
+      "time": 66260,
+      "type": "word",
+      "start": 1101,
+      "end": 1107,
+      "value": "forest"
+    },
+    {
+      "time": 67240,
+      "type": "sentence",
+      "start": 1110,
+      "end": 1127,
+      "value": "Oh no!\" AJ cried."
+    },
+    {
+      "time": 67377,
+      "type": "word",
+      "start": 1110,
+      "end": 1112,
+      "value": "Oh"
+    },
+    {
+      "time": 67552,
+      "type": "word",
+      "start": 1113,
+      "end": 1115,
+      "value": "no"
+    },
+    {
+      "time": 68240,
+      "type": "word",
+      "start": 1118,
+      "end": 1120,
+      "value": "AJ"
+    },
+    {
+      "time": 68552,
+      "type": "word",
+      "start": 1121,
+      "end": 1126,
+      "value": "cried"
+    },
+    {
+      "time": 69470,
+      "type": "sentence",
+      "start": 1129,
+      "end": 1139,
+      "value": "Our wheel!"
+    },
+    {
+      "time": 69657,
+      "type": "word",
+      "start": 1129,
+      "end": 1132,
+      "value": "Our"
+    },
+    {
+      "time": 69782,
+      "type": "word",
+      "start": 1133,
+      "end": 1138,
+      "value": "wheel"
+    },
+    {
+      "time": 70650,
+      "type": "sentence",
+      "start": 1140,
+      "end": 1150,
+      "value": "It's gone!"
+    },
+    {
+      "time": 70787,
+      "type": "word",
+      "start": 1140,
+      "end": 1144,
+      "value": "It's"
+    },
+    {
+      "time": 70962,
+      "type": "word",
+      "start": 1145,
+      "end": 1149,
+      "value": "gone"
+    },
+    {
+      "time": 71880,
+      "type": "sentence",
+      "start": 1152,
+      "end": 1207,
+      "value": "K crouched down, looking at the trail of crushed grass."
+    },
+    {
+      "time": 72005,
+      "type": "word",
+      "start": 1152,
+      "end": 1153,
+      "value": "K"
+    },
+    {
+      "time": 72192,
+      "type": "word",
+      "start": 1154,
+      "end": 1162,
+      "value": "crouched"
+    },
+    {
+      "time": 72592,
+      "type": "word",
+      "start": 1163,
+      "end": 1167,
+      "value": "down"
+    },
+    {
+      "time": 73030,
+      "type": "word",
+      "start": 1169,
+      "end": 1176,
+      "value": "looking"
+    },
+    {
+      "time": 73505,
+      "type": "word",
+      "start": 1177,
+      "end": 1179,
+      "value": "at"
+    },
+    {
+      "time": 73630,
+      "type": "word",
+      "start": 1180,
+      "end": 1183,
+      "value": "the"
+    },
+    {
+      "time": 73755,
+      "type": "word",
+      "start": 1184,
+      "end": 1189,
+      "value": "trail"
+    },
+    {
+      "time": 74005,
+      "type": "word",
+      "start": 1190,
+      "end": 1192,
+      "value": "of"
+    },
+    {
+      "time": 74142,
+      "type": "word",
+      "start": 1193,
+      "end": 1200,
+      "value": "crushed"
+    },
+    {
+      "time": 74442,
+      "type": "word",
+      "start": 1201,
+      "end": 1206,
+      "value": "grass"
+    },
+    {
+      "time": 75372,
+      "type": "sentence",
+      "start": 1209,
+      "end": 1272,
+      "value": "Maybe the forest will show us where it rolled,\" he said gently."
+    },
+    {
+      "time": 75497,
+      "type": "word",
+      "start": 1209,
+      "end": 1214,
+      "value": "Maybe"
+    },
+    {
+      "time": 75747,
+      "type": "word",
+      "start": 1215,
+      "end": 1218,
+      "value": "the"
+    },
+    {
+      "time": 75872,
+      "type": "word",
+      "start": 1219,
+      "end": 1225,
+      "value": "forest"
+    },
+    {
+      "time": 76310,
+      "type": "word",
+      "start": 1226,
+      "end": 1230,
+      "value": "will"
+    },
+    {
+      "time": 76435,
+      "type": "word",
+      "start": 1231,
+      "end": 1235,
+      "value": "show"
+    },
+    {
+      "time": 76685,
+      "type": "word",
+      "start": 1236,
+      "end": 1238,
+      "value": "us"
+    },
+    {
+      "time": 76810,
+      "type": "word",
+      "start": 1239,
+      "end": 1244,
+      "value": "where"
+    },
+    {
+      "time": 76997,
+      "type": "word",
+      "start": 1245,
+      "end": 1247,
+      "value": "it"
+    },
+    {
+      "time": 77122,
+      "type": "word",
+      "start": 1248,
+      "end": 1254,
+      "value": "rolled"
+    },
+    {
+      "time": 77510,
+      "type": "word",
+      "start": 1257,
+      "end": 1259,
+      "value": "he"
+    },
+    {
+      "time": 77760,
+      "type": "word",
+      "start": 1260,
+      "end": 1264,
+      "value": "said"
+    },
+    {
+      "time": 78010,
+      "type": "word",
+      "start": 1265,
+      "end": 1271,
+      "value": "gently"
+    },
+    {
+      "time": 78977,
+      "type": "sentence",
+      "start": 1273,
+      "end": 1292,
+      "value": "AJ kicked a pebble."
+    },
+    {
+      "time": 79165,
+      "type": "word",
+      "start": 1273,
+      "end": 1275,
+      "value": "AJ"
+    },
+    {
+      "time": 79477,
+      "type": "word",
+      "start": 1276,
+      "end": 1282,
+      "value": "kicked"
+    },
+    {
+      "time": 79727,
+      "type": "word",
+      "start": 1283,
+      "end": 1284,
+      "value": "a"
+    },
+    {
+      "time": 79815,
+      "type": "word",
+      "start": 1285,
+      "end": 1291,
+      "value": "pebble"
+    },
+    {
+      "time": 80645,
+      "type": "sentence",
+      "start": 1294,
+      "end": 1319,
+      "value": "But the race starts soon!"
+    },
+    {
+      "time": 80707,
+      "type": "word",
+      "start": 1294,
+      "end": 1297,
+      "value": "But"
+    },
+    {
+      "time": 80895,
+      "type": "word",
+      "start": 1298,
+      "end": 1301,
+      "value": "the"
+    },
+    {
+      "time": 80957,
+      "type": "word",
+      "start": 1302,
+      "end": 1306,
+      "value": "race"
+    },
+    {
+      "time": 81245,
+      "type": "word",
+      "start": 1307,
+      "end": 1313,
+      "value": "starts"
+    },
+    {
+      "time": 81582,
+      "type": "word",
+      "start": 1314,
+      "end": 1318,
+      "value": "soon"
+    },
+    {
+      "time": 82437,
+      "type": "sentence",
+      "start": 1320,
+      "end": 1337,
+      "value": "We can't win now."
+    },
+    {
+      "time": 82562,
+      "type": "word",
+      "start": 1320,
+      "end": 1322,
+      "value": "We"
+    },
+    {
+      "time": 82687,
+      "type": "word",
+      "start": 1323,
+      "end": 1328,
+      "value": "can't"
+    },
+    {
+      "time": 83012,
+      "type": "word",
+      "start": 1329,
+      "end": 1332,
+      "value": "win"
+    },
+    {
+      "time": 83187,
+      "type": "word",
+      "start": 1333,
+      "end": 1336,
+      "value": "now"
+    },
+    {
+      "time": 83980,
+      "type": "sentence",
+      "start": 1339,
+      "end": 1385,
+      "value": "K stood up and brushed the dust off his knees."
+    },
+    {
+      "time": 84105,
+      "type": "word",
+      "start": 1339,
+      "end": 1340,
+      "value": "K"
+    },
+    {
+      "time": 84292,
+      "type": "word",
+      "start": 1341,
+      "end": 1346,
+      "value": "stood"
+    },
+    {
+      "time": 84617,
+      "type": "word",
+      "start": 1347,
+      "end": 1349,
+      "value": "up"
+    },
+    {
+      "time": 84792,
+      "type": "word",
+      "start": 1350,
+      "end": 1353,
+      "value": "and"
+    },
+    {
+      "time": 84917,
+      "type": "word",
+      "start": 1354,
+      "end": 1361,
+      "value": "brushed"
+    },
+    {
+      "time": 85230,
+      "type": "word",
+      "start": 1362,
+      "end": 1365,
+      "value": "the"
+    },
+    {
+      "time": 85355,
+      "type": "word",
+      "start": 1366,
+      "end": 1370,
+      "value": "dust"
+    },
+    {
+      "time": 85705,
+      "type": "word",
+      "start": 1371,
+      "end": 1374,
+      "value": "off"
+    },
+    {
+      "time": 85830,
+      "type": "word",
+      "start": 1375,
+      "end": 1378,
+      "value": "his"
+    },
+    {
+      "time": 86017,
+      "type": "word",
+      "start": 1379,
+      "end": 1384,
+      "value": "knees"
+    },
+    {
+      "time": 86897,
+      "type": "sentence",
+      "start": 1387,
+      "end": 1453,
+      "value": "Maybe the forest has something better than winning waiting for us."
+    },
+    {
+      "time": 87022,
+      "type": "word",
+      "start": 1387,
+      "end": 1392,
+      "value": "Maybe"
+    },
+    {
+      "time": 87272,
+      "type": "word",
+      "start": 1393,
+      "end": 1396,
+      "value": "the"
+    },
+    {
+      "time": 87397,
+      "type": "word",
+      "start": 1397,
+      "end": 1403,
+      "value": "forest"
+    },
+    {
+      "time": 87835,
+      "type": "word",
+      "start": 1404,
+      "end": 1407,
+      "value": "has"
+    },
+    {
+      "time": 87960,
+      "type": "word",
+      "start": 1408,
+      "end": 1417,
+      "value": "something"
+    },
+    {
+      "time": 88335,
+      "type": "word",
+      "start": 1418,
+      "end": 1424,
+      "value": "better"
+    },
+    {
+      "time": 88647,
+      "type": "word",
+      "start": 1425,
+      "end": 1429,
+      "value": "than"
+    },
+    {
+      "time": 88772,
+      "type": "word",
+      "start": 1430,
+      "end": 1437,
+      "value": "winning"
+    },
+    {
+      "time": 89085,
+      "type": "word",
+      "start": 1438,
+      "end": 1445,
+      "value": "waiting"
+    },
+    {
+      "time": 89410,
+      "type": "word",
+      "start": 1446,
+      "end": 1449,
+      "value": "for"
+    },
+    {
+      "time": 89585,
+      "type": "word",
+      "start": 1450,
+      "end": 1452,
+      "value": "us"
+    },
+    {
+      "time": 90377,
+      "type": "sentence",
+      "start": 1455,
+      "end": 1530,
+      "value": "And so, with the sun climbing higher, they began their walk into the woods."
+    },
+    {
+      "time": 90502,
+      "type": "word",
+      "start": 1455,
+      "end": 1458,
+      "value": "And"
+    },
+    {
+      "time": 90690,
+      "type": "word",
+      "start": 1459,
+      "end": 1461,
+      "value": "so"
+    },
+    {
+      "time": 91090,
+      "type": "word",
+      "start": 1463,
+      "end": 1467,
+      "value": "with"
+    },
+    {
+      "time": 91315,
+      "type": "word",
+      "start": 1468,
+      "end": 1471,
+      "value": "the"
+    },
+    {
+      "time": 91415,
+      "type": "word",
+      "start": 1472,
+      "end": 1475,
+      "value": "sun"
+    },
+    {
+      "time": 91690,
+      "type": "word",
+      "start": 1476,
+      "end": 1484,
+      "value": "climbing"
+    },
+    {
+      "time": 92090,
+      "type": "word",
+      "start": 1485,
+      "end": 1491,
+      "value": "higher"
+    },
+    {
+      "time": 92702,
+      "type": "word",
+      "start": 1493,
+      "end": 1497,
+      "value": "they"
+    },
+    {
+      "time": 92890,
+      "type": "word",
+      "start": 1498,
+      "end": 1503,
+      "value": "began"
+    },
+    {
+      "time": 93252,
+      "type": "word",
+      "start": 1504,
+      "end": 1509,
+      "value": "their"
+    },
+    {
+      "time": 93377,
+      "type": "word",
+      "start": 1510,
+      "end": 1514,
+      "value": "walk"
+    },
+    {
+      "time": 93627,
+      "type": "word",
+      "start": 1515,
+      "end": 1519,
+      "value": "into"
+    },
+    {
+      "time": 93815,
+      "type": "word",
+      "start": 1520,
+      "end": 1523,
+      "value": "the"
+    },
+    {
+      "time": 93952,
+      "type": "word",
+      "start": 1524,
+      "end": 1529,
+      "value": "woods"
+    },
+    {
+      "time": 95044,
+      "type": "sentence",
+      "start": 1532,
+      "end": 1597,
+      "value": "The forest greeted them with whispering leaves and dappled light."
+    },
+    {
+      "time": 95169,
+      "type": "word",
+      "start": 1532,
+      "end": 1535,
+      "value": "The"
+    },
+    {
+      "time": 95282,
+      "type": "word",
+      "start": 1536,
+      "end": 1542,
+      "value": "forest"
+    },
+    {
+      "time": 95669,
+      "type": "word",
+      "start": 1543,
+      "end": 1550,
+      "value": "greeted"
+    },
+    {
+      "time": 96044,
+      "type": "word",
+      "start": 1551,
+      "end": 1555,
+      "value": "them"
+    },
+    {
+      "time": 96244,
+      "type": "word",
+      "start": 1556,
+      "end": 1560,
+      "value": "with"
+    },
+    {
+      "time": 96419,
+      "type": "word",
+      "start": 1561,
+      "end": 1571,
+      "value": "whispering"
+    },
+    {
+      "time": 96919,
+      "type": "word",
+      "start": 1572,
+      "end": 1578,
+      "value": "leaves"
+    },
+    {
+      "time": 97307,
+      "type": "word",
+      "start": 1579,
+      "end": 1582,
+      "value": "and"
+    },
+    {
+      "time": 97432,
+      "type": "word",
+      "start": 1583,
+      "end": 1590,
+      "value": "dappled"
+    },
+    {
+      "time": 97869,
+      "type": "word",
+      "start": 1591,
+      "end": 1596,
+      "value": "light"
+    },
+    {
+      "time": 98724,
+      "type": "sentence",
+      "start": 1598,
+      "end": 1644,
+      "value": "The air smelled of damp earth and wildflowers."
+    },
+    {
+      "time": 98849,
+      "type": "word",
+      "start": 1598,
+      "end": 1601,
+      "value": "The"
+    },
+    {
+      "time": 99024,
+      "type": "word",
+      "start": 1602,
+      "end": 1605,
+      "value": "air"
+    },
+    {
+      "time": 99224,
+      "type": "word",
+      "start": 1606,
+      "end": 1613,
+      "value": "smelled"
+    },
+    {
+      "time": 99562,
+      "type": "word",
+      "start": 1614,
+      "end": 1616,
+      "value": "of"
+    },
+    {
+      "time": 99724,
+      "type": "word",
+      "start": 1617,
+      "end": 1621,
+      "value": "damp"
+    },
+    {
+      "time": 100099,
+      "type": "word",
+      "start": 1622,
+      "end": 1627,
+      "value": "earth"
+    },
+    {
+      "time": 100349,
+      "type": "word",
+      "start": 1628,
+      "end": 1631,
+      "value": "and"
+    },
+    {
+      "time": 100487,
+      "type": "word",
+      "start": 1632,
+      "end": 1643,
+      "value": "wildflowers"
+    },
+    {
+      "time": 101804,
+      "type": "sentence",
+      "start": 1645,
+      "end": 1678,
+      "value": "But AJ's feet tapped impatiently."
+    },
+    {
+      "time": 101867,
+      "type": "word",
+      "start": 1645,
+      "end": 1648,
+      "value": "But"
+    },
+    {
+      "time": 102104,
+      "type": "word",
+      "start": 1649,
+      "end": 1653,
+      "value": "AJ's"
+    },
+    {
+      "time": 102517,
+      "type": "word",
+      "start": 1654,
+      "end": 1658,
+      "value": "feet"
+    },
+    {
+      "time": 102804,
+      "type": "word",
+      "start": 1659,
+      "end": 1665,
+      "value": "tapped"
+    },
+    {
+      "time": 103117,
+      "type": "word",
+      "start": 1666,
+      "end": 1677,
+      "value": "impatiently"
+    },
+    {
+      "time": 104334,
+      "type": "sentence",
+      "start": 1680,
+      "end": 1705,
+      "value": "Do you see the wheel yet?"
+    },
+    {
+      "time": 104434,
+      "type": "word",
+      "start": 1680,
+      "end": 1682,
+      "value": "Do"
+    },
+    {
+      "time": 104534,
+      "type": "word",
+      "start": 1683,
+      "end": 1686,
+      "value": "you"
+    },
+    {
+      "time": 104647,
+      "type": "word",
+      "start": 1687,
+      "end": 1690,
+      "value": "see"
+    },
+    {
+      "time": 104834,
+      "type": "word",
+      "start": 1691,
+      "end": 1694,
+      "value": "the"
+    },
+    {
+      "time": 104959,
+      "type": "word",
+      "start": 1695,
+      "end": 1700,
+      "value": "wheel"
+    },
+    {
+      "time": 105272,
+      "type": "word",
+      "start": 1701,
+      "end": 1704,
+      "value": "yet"
+    },
+    {
+      "time": 106002,
+      "type": "sentence",
+      "start": 1706,
+      "end": 1733,
+      "value": "Maybe it rolled farther in."
+    },
+    {
+      "time": 106127,
+      "type": "word",
+      "start": 1706,
+      "end": 1711,
+      "value": "Maybe"
+    },
+    {
+      "time": 106452,
+      "type": "word",
+      "start": 1712,
+      "end": 1714,
+      "value": "it"
+    },
+    {
+      "time": 106564,
+      "type": "word",
+      "start": 1715,
+      "end": 1721,
+      "value": "rolled"
+    },
+    {
+      "time": 106839,
+      "type": "word",
+      "start": 1722,
+      "end": 1729,
+      "value": "farther"
+    },
+    {
+      "time": 107252,
+      "type": "word",
+      "start": 1730,
+      "end": 1732,
+      "value": "in"
+    },
+    {
+      "time": 108019,
+      "type": "sentence",
+      "start": 1735,
+      "end": 1763,
+      "value": "K stopped and looked around."
+    },
+    {
+      "time": 108144,
+      "type": "word",
+      "start": 1735,
+      "end": 1736,
+      "value": "K"
+    },
+    {
+      "time": 108332,
+      "type": "word",
+      "start": 1737,
+      "end": 1744,
+      "value": "stopped"
+    },
+    {
+      "time": 108707,
+      "type": "word",
+      "start": 1745,
+      "end": 1748,
+      "value": "and"
+    },
+    {
+      "time": 108832,
+      "type": "word",
+      "start": 1749,
+      "end": 1755,
+      "value": "looked"
+    },
+    {
+      "time": 109082,
+      "type": "word",
+      "start": 1756,
+      "end": 1762,
+      "value": "around"
+    },
+    {
+      "time": 109974,
+      "type": "sentence",
+      "start": 1765,
+      "end": 1775,
+      "value": "Slow down."
+    },
+    {
+      "time": 110162,
+      "type": "word",
+      "start": 1765,
+      "end": 1769,
+      "value": "Slow"
+    },
+    {
+      "time": 110474,
+      "type": "word",
+      "start": 1770,
+      "end": 1774,
+      "value": "down"
+    },
+    {
+      "time": 111329,
+      "type": "sentence",
+      "start": 1776,
+      "end": 1788,
+      "value": "Look closer."
+    },
+    {
+      "time": 111454,
+      "type": "word",
+      "start": 1776,
+      "end": 1780,
+      "value": "Look"
+    },
+    {
+      "time": 111642,
+      "type": "word",
+      "start": 1781,
+      "end": 1787,
+      "value": "closer"
+    },
+    {
+      "time": 112722,
+      "type": "sentence",
+      "start": 1790,
+      "end": 1839,
+      "value": "AJ squinted at the trees but soon got distracted."
+    },
+    {
+      "time": 112909,
+      "type": "word",
+      "start": 1790,
+      "end": 1792,
+      "value": "AJ"
+    },
+    {
+      "time": 113222,
+      "type": "word",
+      "start": 1793,
+      "end": 1801,
+      "value": "squinted"
+    },
+    {
+      "time": 113659,
+      "type": "word",
+      "start": 1802,
+      "end": 1804,
+      "value": "at"
+    },
+    {
+      "time": 113759,
+      "type": "word",
+      "start": 1805,
+      "end": 1808,
+      "value": "the"
+    },
+    {
+      "time": 113859,
+      "type": "word",
+      "start": 1809,
+      "end": 1814,
+      "value": "trees"
+    },
+    {
+      "time": 114234,
+      "type": "word",
+      "start": 1815,
+      "end": 1818,
+      "value": "but"
+    },
+    {
+      "time": 114472,
+      "type": "word",
+      "start": 1819,
+      "end": 1823,
+      "value": "soon"
+    },
+    {
+      "time": 114659,
+      "type": "word",
+      "start": 1824,
+      "end": 1827,
+      "value": "got"
+    },
+    {
+      "time": 114847,
+      "type": "word",
+      "start": 1828,
+      "end": 1838,
+      "value": "distracted"
+    },
+    {
+      "time": 116039,
+      "type": "sentence",
+      "start": 1841,
+      "end": 1852,
+      "value": "Whoa, look!"
+    },
+    {
+      "time": 116177,
+      "type": "word",
+      "start": 1841,
+      "end": 1845,
+      "value": "Whoa"
+    },
+    {
+      "time": 116489,
+      "type": "word",
+      "start": 1847,
+      "end": 1851,
+      "value": "look"
+    },
+    {
+      "time": 117332,
+      "type": "sentence",
+      "start": 1853,
+      "end": 1868,
+      "value": "A shiny pebble!"
+    },
+    {
+      "time": 117469,
+      "type": "word",
+      "start": 1853,
+      "end": 1854,
+      "value": "A"
+    },
+    {
+      "time": 117569,
+      "type": "word",
+      "start": 1855,
+      "end": 1860,
+      "value": "shiny"
+    },
+    {
+      "time": 117894,
+      "type": "word",
+      "start": 1861,
+      "end": 1867,
+      "value": "pebble"
+    },
+    {
+      "time": 118837,
+      "type": "sentence",
+      "start": 1870,
+      "end": 1897,
+      "value": "He bent down, pocketing it."
+    },
+    {
+      "time": 118962,
+      "type": "word",
+      "start": 1870,
+      "end": 1872,
+      "value": "He"
+    },
+    {
+      "time": 119087,
+      "type": "word",
+      "start": 1873,
+      "end": 1877,
+      "value": "bent"
+    },
+    {
+      "time": 119399,
+      "type": "word",
+      "start": 1878,
+      "end": 1882,
+      "value": "down"
+    },
+    {
+      "time": 119837,
+      "type": "word",
+      "start": 1884,
+      "end": 1893,
+      "value": "pocketing"
+    },
+    {
+      "time": 120399,
+      "type": "word",
+      "start": 1894,
+      "end": 1896,
+      "value": "it"
+    },
+    {
+      "time": 121067,
+      "type": "sentence",
+      "start": 1898,
+      "end": 1948,
+      "value": "Then a bright blue butterfly danced past his nose."
+    },
+    {
+      "time": 121192,
+      "type": "word",
+      "start": 1898,
+      "end": 1902,
+      "value": "Then"
+    },
+    {
+      "time": 121317,
+      "type": "word",
+      "start": 1903,
+      "end": 1904,
+      "value": "a"
+    },
+    {
+      "time": 121379,
+      "type": "word",
+      "start": 1905,
+      "end": 1911,
+      "value": "bright"
+    },
+    {
+      "time": 121629,
+      "type": "word",
+      "start": 1912,
+      "end": 1916,
+      "value": "blue"
+    },
+    {
+      "time": 121904,
+      "type": "word",
+      "start": 1917,
+      "end": 1926,
+      "value": "butterfly"
+    },
+    {
+      "time": 122442,
+      "type": "word",
+      "start": 1927,
+      "end": 1933,
+      "value": "danced"
+    },
+    {
+      "time": 122792,
+      "type": "word",
+      "start": 1934,
+      "end": 1938,
+      "value": "past"
+    },
+    {
+      "time": 123154,
+      "type": "word",
+      "start": 1939,
+      "end": 1942,
+      "value": "his"
+    },
+    {
+      "time": 123329,
+      "type": "word",
+      "start": 1943,
+      "end": 1947,
+      "value": "nose"
+    },
+    {
+      "time": 124209,
+      "type": "sentence",
+      "start": 1950,
+      "end": 1960,
+      "value": "Hey, wait!"
+    },
+    {
+      "time": 124334,
+      "type": "word",
+      "start": 1950,
+      "end": 1953,
+      "value": "Hey"
+    },
+    {
+      "time": 124659,
+      "type": "word",
+      "start": 1955,
+      "end": 1959,
+      "value": "wait"
+    },
+    {
+      "time": 125527,
+      "type": "sentence",
+      "start": 1961,
+      "end": 1975,
+      "value": "I'll catch it!"
+    },
+    {
+      "time": 125664,
+      "type": "word",
+      "start": 1961,
+      "end": 1965,
+      "value": "I'll"
+    },
+    {
+      "time": 125827,
+      "type": "word",
+      "start": 1966,
+      "end": 1971,
+      "value": "catch"
+    },
+    {
+      "time": 126089,
+      "type": "word",
+      "start": 1972,
+      "end": 1974,
+      "value": "it"
+    },
+    {
+      "time": 126694,
+      "type": "sentence",
+      "start": 1977,
+      "end": 1996,
+      "value": "K smiled patiently."
+    },
+    {
+      "time": 126794,
+      "type": "word",
+      "start": 1977,
+      "end": 1978,
+      "value": "K"
+    },
+    {
+      "time": 127007,
+      "type": "word",
+      "start": 1979,
+      "end": 1985,
+      "value": "smiled"
+    },
+    {
+      "time": 127407,
+      "type": "word",
+      "start": 1986,
+      "end": 1995,
+      "value": "patiently"
+    },
+    {
+      "time": 128562,
+      "type": "sentence",
+      "start": 1998,
+      "end": 2030,
+      "value": "AJ, what are you really chasing?"
+    },
+    {
+      "time": 128699,
+      "type": "word",
+      "start": 1998,
+      "end": 2000,
+      "value": "AJ"
+    },
+    {
+      "time": 129274,
+      "type": "word",
+      "start": 2002,
+      "end": 2006,
+      "value": "what"
+    },
+    {
+      "time": 129624,
+      "type": "word",
+      "start": 2007,
+      "end": 2010,
+      "value": "are"
+    },
+    {
+      "time": 129699,
+      "type": "word",
+      "start": 2011,
+      "end": 2014,
+      "value": "you"
+    },
+    {
+      "time": 129812,
+      "type": "word",
+      "start": 2015,
+      "end": 2021,
+      "value": "really"
+    },
+    {
+      "time": 130124,
+      "type": "word",
+      "start": 2022,
+      "end": 2029,
+      "value": "chasing"
+    },
+    {
+      "time": 131104,
+      "type": "sentence",
+      "start": 2033,
+      "end": 2047,
+      "value": "The butterfly!"
+    },
+    {
+      "time": 131229,
+      "type": "word",
+      "start": 2033,
+      "end": 2036,
+      "value": "The"
+    },
+    {
+      "time": 131304,
+      "type": "word",
+      "start": 2037,
+      "end": 2046,
+      "value": "butterfly"
+    },
+    {
+      "time": 132434,
+      "type": "sentence",
+      "start": 2050,
+      "end": 2063,
+      "value": "Are you sure?"
+    },
+    {
+      "time": 132559,
+      "type": "word",
+      "start": 2050,
+      "end": 2053,
+      "value": "Are"
+    },
+    {
+      "time": 132684,
+      "type": "word",
+      "start": 2054,
+      "end": 2057,
+      "value": "you"
+    },
+    {
+      "time": 132847,
+      "type": "word",
+      "start": 2058,
+      "end": 2062,
+      "value": "sure"
+    },
+    {
+      "time": 133727,
+      "type": "sentence",
+      "start": 2065,
+      "end": 2093,
+      "value": "K asked with a knowing grin."
+    },
+    {
+      "time": 133852,
+      "type": "word",
+      "start": 2065,
+      "end": 2066,
+      "value": "K"
+    },
+    {
+      "time": 134064,
+      "type": "word",
+      "start": 2067,
+      "end": 2072,
+      "value": "asked"
+    },
+    {
+      "time": 134439,
+      "type": "word",
+      "start": 2073,
+      "end": 2077,
+      "value": "with"
+    },
+    {
+      "time": 134602,
+      "type": "word",
+      "start": 2078,
+      "end": 2079,
+      "value": "a"
+    },
+    {
+      "time": 134727,
+      "type": "word",
+      "start": 2080,
+      "end": 2087,
+      "value": "knowing"
+    },
+    {
+      "time": 135039,
+      "type": "word",
+      "start": 2088,
+      "end": 2092,
+      "value": "grin"
+    },
+    {
+      "time": 135919,
+      "type": "sentence",
+      "start": 2095,
+      "end": 2154,
+      "value": "Or is your mind chasing everything except what we came for?"
+    },
+    {
+      "time": 136044,
+      "type": "word",
+      "start": 2095,
+      "end": 2097,
+      "value": "Or"
+    },
+    {
+      "time": 136169,
+      "type": "word",
+      "start": 2098,
+      "end": 2100,
+      "value": "is"
+    },
+    {
+      "time": 136294,
+      "type": "word",
+      "start": 2101,
+      "end": 2105,
+      "value": "your"
+    },
+    {
+      "time": 136419,
+      "type": "word",
+      "start": 2106,
+      "end": 2110,
+      "value": "mind"
+    },
+    {
+      "time": 136732,
+      "type": "word",
+      "start": 2111,
+      "end": 2118,
+      "value": "chasing"
+    },
+    {
+      "time": 137069,
+      "type": "word",
+      "start": 2119,
+      "end": 2129,
+      "value": "everything"
+    },
+    {
+      "time": 137507,
+      "type": "word",
+      "start": 2130,
+      "end": 2136,
+      "value": "except"
+    },
+    {
+      "time": 137857,
+      "type": "word",
+      "start": 2137,
+      "end": 2141,
+      "value": "what"
+    },
+    {
+      "time": 138044,
+      "type": "word",
+      "start": 2142,
+      "end": 2144,
+      "value": "we"
+    },
+    {
+      "time": 138157,
+      "type": "word",
+      "start": 2145,
+      "end": 2149,
+      "value": "came"
+    },
+    {
+      "time": 138382,
+      "type": "word",
+      "start": 2150,
+      "end": 2153,
+      "value": "for"
+    },
+    {
+      "time": 139174,
+      "type": "sentence",
+      "start": 2156,
+      "end": 2184,
+      "value": "AJ frowned but said nothing."
+    },
+    {
+      "time": 139362,
+      "type": "word",
+      "start": 2156,
+      "end": 2158,
+      "value": "AJ"
+    },
+    {
+      "time": 139674,
+      "type": "word",
+      "start": 2159,
+      "end": 2166,
+      "value": "frowned"
+    },
+    {
+      "time": 140012,
+      "type": "word",
+      "start": 2167,
+      "end": 2170,
+      "value": "but"
+    },
+    {
+      "time": 140174,
+      "type": "word",
+      "start": 2171,
+      "end": 2175,
+      "value": "said"
+    },
+    {
+      "time": 140424,
+      "type": "word",
+      "start": 2176,
+      "end": 2183,
+      "value": "nothing"
+    },
+    {
+      "time": 141367,
+      "type": "sentence",
+      "start": 2185,
+      "end": 2250,
+      "value": "They walked deeper until they heard a faint tack-tack-tack sound."
+    },
+    {
+      "time": 141492,
+      "type": "word",
+      "start": 2185,
+      "end": 2189,
+      "value": "They"
+    },
+    {
+      "time": 141679,
+      "type": "word",
+      "start": 2190,
+      "end": 2196,
+      "value": "walked"
+    },
+    {
+      "time": 141992,
+      "type": "word",
+      "start": 2197,
+      "end": 2203,
+      "value": "deeper"
+    },
+    {
+      "time": 142367,
+      "type": "word",
+      "start": 2204,
+      "end": 2209,
+      "value": "until"
+    },
+    {
+      "time": 142617,
+      "type": "word",
+      "start": 2210,
+      "end": 2214,
+      "value": "they"
+    },
+    {
+      "time": 142804,
+      "type": "word",
+      "start": 2215,
+      "end": 2220,
+      "value": "heard"
+    },
+    {
+      "time": 142992,
+      "type": "word",
+      "start": 2221,
+      "end": 2222,
+      "value": "a"
+    },
+    {
+      "time": 143117,
+      "type": "word",
+      "start": 2223,
+      "end": 2228,
+      "value": "faint"
+    },
+    {
+      "time": 143404,
+      "type": "word",
+      "start": 2229,
+      "end": 2243,
+      "value": "tack-tack-tack"
+    },
+    {
+      "time": 144154,
+      "type": "word",
+      "start": 2244,
+      "end": 2249,
+      "value": "sound"
+    },
+    {
+      "time": 145284,
+      "type": "sentence",
+      "start": 2252,
+      "end": 2344,
+      "value": "Under a tall sal tree, a tiny squirrel was busy stacking acorns into a perfect little tower."
+    },
+    {
+      "time": 145409,
+      "type": "word",
+      "start": 2252,
+      "end": 2257,
+      "value": "Under"
+    },
+    {
+      "time": 145597,
+      "type": "word",
+      "start": 2258,
+      "end": 2259,
+      "value": "a"
+    },
+    {
+      "time": 145734,
+      "type": "word",
+      "start": 2260,
+      "end": 2264,
+      "value": "tall"
+    },
+    {
+      "time": 145997,
+      "type": "word",
+      "start": 2265,
+      "end": 2268,
+      "value": "sal"
+    },
+    {
+      "time": 146284,
+      "type": "word",
+      "start": 2269,
+      "end": 2273,
+      "value": "tree"
+    },
+    {
+      "time": 146847,
+      "type": "word",
+      "start": 2275,
+      "end": 2276,
+      "value": "a"
+    },
+    {
+      "time": 147034,
+      "type": "word",
+      "start": 2277,
+      "end": 2281,
+      "value": "tiny"
+    },
+    {
+      "time": 147372,
+      "type": "word",
+      "start": 2282,
+      "end": 2290,
+      "value": "squirrel"
+    },
+    {
+      "time": 147722,
+      "type": "word",
+      "start": 2291,
+      "end": 2294,
+      "value": "was"
+    },
+    {
+      "time": 147922,
+      "type": "word",
+      "start": 2295,
+      "end": 2299,
+      "value": "busy"
+    },
+    {
+      "time": 148234,
+      "type": "word",
+      "start": 2300,
+      "end": 2308,
+      "value": "stacking"
+    },
+    {
+      "time": 148722,
+      "type": "word",
+      "start": 2309,
+      "end": 2315,
+      "value": "acorns"
+    },
+    {
+      "time": 149234,
+      "type": "word",
+      "start": 2316,
+      "end": 2320,
+      "value": "into"
+    },
+    {
+      "time": 149472,
+      "type": "word",
+      "start": 2321,
+      "end": 2322,
+      "value": "a"
+    },
+    {
+      "time": 149534,
+      "type": "word",
+      "start": 2323,
+      "end": 2330,
+      "value": "perfect"
+    },
+    {
+      "time": 149997,
+      "type": "word",
+      "start": 2331,
+      "end": 2337,
+      "value": "little"
+    },
+    {
+      "time": 150234,
+      "type": "word",
+      "start": 2338,
+      "end": 2343,
+      "value": "tower"
+    },
+    {
+      "time": 151139,
+      "type": "sentence",
+      "start": 2346,
+      "end": 2382,
+      "value": "Why are you stacking them so slowly?"
+    },
+    {
+      "time": 151264,
+      "type": "word",
+      "start": 2346,
+      "end": 2349,
+      "value": "Why"
+    },
+    {
+      "time": 151389,
+      "type": "word",
+      "start": 2350,
+      "end": 2353,
+      "value": "are"
+    },
+    {
+      "time": 151514,
+      "type": "word",
+      "start": 2354,
+      "end": 2357,
+      "value": "you"
+    },
+    {
+      "time": 151639,
+      "type": "word",
+      "start": 2358,
+      "end": 2366,
+      "value": "stacking"
+    },
+    {
+      "time": 152077,
+      "type": "word",
+      "start": 2367,
+      "end": 2371,
+      "value": "them"
+    },
+    {
+      "time": 152202,
+      "type": "word",
+      "start": 2372,
+      "end": 2374,
+      "value": "so"
+    },
+    {
+      "time": 152389,
+      "type": "word",
+      "start": 2375,
+      "end": 2381,
+      "value": "slowly"
+    },
+    {
+      "time": 153407,
+      "type": "sentence",
+      "start": 2384,
+      "end": 2393,
+      "value": "AJ asked."
+    },
+    {
+      "time": 153594,
+      "type": "word",
+      "start": 2384,
+      "end": 2386,
+      "value": "AJ"
+    },
+    {
+      "time": 153969,
+      "type": "word",
+      "start": 2387,
+      "end": 2392,
+      "value": "asked"
+    },
+    {
+      "time": 154937,
+      "type": "sentence",
+      "start": 2395,
+      "end": 2424,
+      "value": "You could be done in no time!"
+    },
+    {
+      "time": 155062,
+      "type": "word",
+      "start": 2395,
+      "end": 2398,
+      "value": "You"
+    },
+    {
+      "time": 155187,
+      "type": "word",
+      "start": 2399,
+      "end": 2404,
+      "value": "could"
+    },
+    {
+      "time": 155374,
+      "type": "word",
+      "start": 2405,
+      "end": 2407,
+      "value": "be"
+    },
+    {
+      "time": 155499,
+      "type": "word",
+      "start": 2408,
+      "end": 2412,
+      "value": "done"
+    },
+    {
+      "time": 155749,
+      "type": "word",
+      "start": 2413,
+      "end": 2415,
+      "value": "in"
+    },
+    {
+      "time": 155874,
+      "type": "word",
+      "start": 2416,
+      "end": 2418,
+      "value": "no"
+    },
+    {
+      "time": 156074,
+      "type": "word",
+      "start": 2419,
+      "end": 2423,
+      "value": "time"
+    },
+    {
+      "time": 156992,
+      "type": "sentence",
+      "start": 2426,
+      "end": 2454,
+      "value": "The squirrel didn't look up."
+    },
+    {
+      "time": 157054,
+      "type": "word",
+      "start": 2426,
+      "end": 2429,
+      "value": "The"
+    },
+    {
+      "time": 157229,
+      "type": "word",
+      "start": 2430,
+      "end": 2438,
+      "value": "squirrel"
+    },
+    {
+      "time": 157617,
+      "type": "word",
+      "start": 2439,
+      "end": 2445,
+      "value": "didn't"
+    },
+    {
+      "time": 157904,
+      "type": "word",
+      "start": 2446,
+      "end": 2450,
+      "value": "look"
+    },
+    {
+      "time": 158129,
+      "type": "word",
+      "start": 2451,
+      "end": 2453,
+      "value": "up"
+    },
+    {
+      "time": 158834,
+      "type": "sentence",
+      "start": 2456,
+      "end": 2500,
+      "value": "If I rush,\" he said softly, \"the pile falls."
+    },
+    {
+      "time": 158959,
+      "type": "word",
+      "start": 2456,
+      "end": 2458,
+      "value": "If"
+    },
+    {
+      "time": 159147,
+      "type": "word",
+      "start": 2459,
+      "end": 2460,
+      "value": "I"
+    },
+    {
+      "time": 159247,
+      "type": "word",
+      "start": 2461,
+      "end": 2465,
+      "value": "rush"
+    },
+    {
+      "time": 159672,
+      "type": "word",
+      "start": 2468,
+      "end": 2470,
+      "value": "he"
+    },
+    {
+      "time": 159897,
+      "type": "word",
+      "start": 2471,
+      "end": 2475,
+      "value": "said"
+    },
+    {
+      "time": 160147,
+      "type": "word",
+      "start": 2476,
+      "end": 2482,
+      "value": "softly"
+    },
+    {
+      "time": 160797,
+      "type": "word",
+      "start": 2485,
+      "end": 2488,
+      "value": "the"
+    },
+    {
+      "time": 160959,
+      "type": "word",
+      "start": 2489,
+      "end": 2493,
+      "value": "pile"
+    },
+    {
+      "time": 161222,
+      "type": "word",
+      "start": 2494,
+      "end": 2499,
+      "value": "falls"
+    },
+    {
+      "time": 162152,
+      "type": "sentence",
+      "start": 2501,
+      "end": 2523,
+      "value": "Focus keeps it steady."
+    },
+    {
+      "time": 162277,
+      "type": "word",
+      "start": 2501,
+      "end": 2506,
+      "value": "Focus"
+    },
+    {
+      "time": 162652,
+      "type": "word",
+      "start": 2507,
+      "end": 2512,
+      "value": "keeps"
+    },
+    {
+      "time": 162964,
+      "type": "word",
+      "start": 2513,
+      "end": 2515,
+      "value": "it"
+    },
+    {
+      "time": 163089,
+      "type": "word",
+      "start": 2516,
+      "end": 2522,
+      "value": "steady"
+    },
+    {
+      "time": 164007,
+      "type": "sentence",
+      "start": 2525,
+      "end": 2545,
+      "value": "AJ puffed his chest."
+    },
+    {
+      "time": 164194,
+      "type": "word",
+      "start": 2525,
+      "end": 2527,
+      "value": "AJ"
+    },
+    {
+      "time": 164507,
+      "type": "word",
+      "start": 2528,
+      "end": 2534,
+      "value": "puffed"
+    },
+    {
+      "time": 164819,
+      "type": "word",
+      "start": 2535,
+      "end": 2538,
+      "value": "his"
+    },
+    {
+      "time": 165007,
+      "type": "word",
+      "start": 2539,
+      "end": 2544,
+      "value": "chest"
+    },
+    {
+      "time": 165899,
+      "type": "sentence",
+      "start": 2547,
+      "end": 2566,
+      "value": "I can do it faster!"
+    },
+    {
+      "time": 166037,
+      "type": "word",
+      "start": 2547,
+      "end": 2548,
+      "value": "I"
+    },
+    {
+      "time": 166149,
+      "type": "word",
+      "start": 2549,
+      "end": 2552,
+      "value": "can"
+    },
+    {
+      "time": 166274,
+      "type": "word",
+      "start": 2553,
+      "end": 2555,
+      "value": "do"
+    },
+    {
+      "time": 166474,
+      "type": "word",
+      "start": 2556,
+      "end": 2558,
+      "value": "it"
+    },
+    {
+      "time": 166587,
+      "type": "word",
+      "start": 2559,
+      "end": 2565,
+      "value": "faster"
+    },
+    {
+      "time": 167604,
+      "type": "sentence",
+      "start": 2568,
+      "end": 2636,
+      "value": "He scooped a handful of acorns and plopped them onto the pile-crash!"
+    },
+    {
+      "time": 167729,
+      "type": "word",
+      "start": 2568,
+      "end": 2570,
+      "value": "He"
+    },
+    {
+      "time": 167854,
+      "type": "word",
+      "start": 2571,
+      "end": 2578,
+      "value": "scooped"
+    },
+    {
+      "time": 168242,
+      "type": "word",
+      "start": 2579,
+      "end": 2580,
+      "value": "a"
+    },
+    {
+      "time": 168292,
+      "type": "word",
+      "start": 2581,
+      "end": 2588,
+      "value": "handful"
+    },
+    {
+      "time": 168792,
+      "type": "word",
+      "start": 2589,
+      "end": 2591,
+      "value": "of"
+    },
+    {
+      "time": 168917,
+      "type": "word",
+      "start": 2592,
+      "end": 2598,
+      "value": "acorns"
+    },
+    {
+      "time": 169492,
+      "type": "word",
+      "start": 2599,
+      "end": 2602,
+      "value": "and"
+    },
+    {
+      "time": 169729,
+      "type": "word",
+      "start": 2603,
+      "end": 2610,
+      "value": "plopped"
+    },
+    {
+      "time": 169992,
+      "type": "word",
+      "start": 2611,
+      "end": 2615,
+      "value": "them"
+    },
+    {
+      "time": 170167,
+      "type": "word",
+      "start": 2616,
+      "end": 2620,
+      "value": "onto"
+    },
+    {
+      "time": 170392,
+      "type": "word",
+      "start": 2621,
+      "end": 2624,
+      "value": "the"
+    },
+    {
+      "time": 170492,
+      "type": "word",
+      "start": 2625,
+      "end": 2635,
+      "value": "pile-crash"
+    },
+    {
+      "time": 171747,
+      "type": "sentence",
+      "start": 2637,
+      "end": 2660,
+      "value": "The tower tumbled down."
+    },
+    {
+      "time": 171809,
+      "type": "word",
+      "start": 2637,
+      "end": 2640,
+      "value": "The"
+    },
+    {
+      "time": 171984,
+      "type": "word",
+      "start": 2641,
+      "end": 2646,
+      "value": "tower"
+    },
+    {
+      "time": 172309,
+      "type": "word",
+      "start": 2647,
+      "end": 2654,
+      "value": "tumbled"
+    },
+    {
+      "time": 172747,
+      "type": "word",
+      "start": 2655,
+      "end": 2659,
+      "value": "down"
+    },
+    {
+      "time": 173564,
+      "type": "sentence",
+      "start": 2661,
+      "end": 2703,
+      "value": "The squirrel giggled, handing AJ an acorn."
+    },
+    {
+      "time": 173664,
+      "type": "word",
+      "start": 2661,
+      "end": 2664,
+      "value": "The"
+    },
+    {
+      "time": 173802,
+      "type": "word",
+      "start": 2665,
+      "end": 2673,
+      "value": "squirrel"
+    },
+    {
+      "time": 174189,
+      "type": "word",
+      "start": 2674,
+      "end": 2681,
+      "value": "giggled"
+    },
+    {
+      "time": 174714,
+      "type": "word",
+      "start": 2683,
+      "end": 2690,
+      "value": "handing"
+    },
+    {
+      "time": 175314,
+      "type": "word",
+      "start": 2691,
+      "end": 2693,
+      "value": "AJ"
+    },
+    {
+      "time": 175652,
+      "type": "word",
+      "start": 2694,
+      "end": 2696,
+      "value": "an"
+    },
+    {
+      "time": 175877,
+      "type": "word",
+      "start": 2697,
+      "end": 2702,
+      "value": "acorn"
+    },
+    {
+      "time": 176819,
+      "type": "sentence",
+      "start": 2705,
+      "end": 2715,
+      "value": "Try again."
+    },
+    {
+      "time": 176882,
+      "type": "word",
+      "start": 2705,
+      "end": 2708,
+      "value": "Try"
+    },
+    {
+      "time": 177194,
+      "type": "word",
+      "start": 2709,
+      "end": 2714,
+      "value": "again"
+    },
+    {
+      "time": 178112,
+      "type": "sentence",
+      "start": 2717,
+      "end": 2750,
+      "value": "This time, AJ took a deep breath."
+    },
+    {
+      "time": 178237,
+      "type": "word",
+      "start": 2717,
+      "end": 2721,
+      "value": "This"
+    },
+    {
+      "time": 178487,
+      "type": "word",
+      "start": 2722,
+      "end": 2726,
+      "value": "time"
+    },
+    {
+      "time": 178862,
+      "type": "word",
+      "start": 2728,
+      "end": 2730,
+      "value": "AJ"
+    },
+    {
+      "time": 179424,
+      "type": "word",
+      "start": 2731,
+      "end": 2735,
+      "value": "took"
+    },
+    {
+      "time": 179612,
+      "type": "word",
+      "start": 2736,
+      "end": 2737,
+      "value": "a"
+    },
+    {
+      "time": 179674,
+      "type": "word",
+      "start": 2738,
+      "end": 2742,
+      "value": "deep"
+    },
+    {
+      "time": 179924,
+      "type": "word",
+      "start": 2743,
+      "end": 2749,
+      "value": "breath"
+    },
+    {
+      "time": 180779,
+      "type": "sentence",
+      "start": 2751,
+      "end": 2772,
+      "value": "He stacked one acorn."
+    },
+    {
+      "time": 180904,
+      "type": "word",
+      "start": 2751,
+      "end": 2753,
+      "value": "He"
+    },
+    {
+      "time": 181029,
+      "type": "word",
+      "start": 2754,
+      "end": 2761,
+      "value": "stacked"
+    },
+    {
+      "time": 181404,
+      "type": "word",
+      "start": 2762,
+      "end": 2765,
+      "value": "one"
+    },
+    {
+      "time": 181717,
+      "type": "word",
+      "start": 2766,
+      "end": 2771,
+      "value": "acorn"
+    },
+    {
+      "time": 182684,
+      "type": "sentence",
+      "start": 2773,
+      "end": 2786,
+      "value": "Then another."
+    },
+    {
+      "time": 182822,
+      "type": "word",
+      "start": 2773,
+      "end": 2777,
+      "value": "Then"
+    },
+    {
+      "time": 182997,
+      "type": "word",
+      "start": 2778,
+      "end": 2785,
+      "value": "another"
+    },
+    {
+      "time": 183977,
+      "type": "sentence",
+      "start": 2787,
+      "end": 2800,
+      "value": "Then another."
+    },
+    {
+      "time": 184114,
+      "type": "word",
+      "start": 2787,
+      "end": 2791,
+      "value": "Then"
+    },
+    {
+      "time": 184289,
+      "type": "word",
+      "start": 2792,
+      "end": 2799,
+      "value": "another"
+    },
+    {
+      "time": 185269,
+      "type": "sentence",
+      "start": 2801,
+      "end": 2808,
+      "value": "Slowly."
+    },
+    {
+      "time": 185457,
+      "type": "word",
+      "start": 2801,
+      "end": 2807,
+      "value": "Slowly"
+    },
+    {
+      "time": 186474,
+      "type": "sentence",
+      "start": 2809,
+      "end": 2819,
+      "value": "Carefully."
+    },
+    {
+      "time": 186599,
+      "type": "word",
+      "start": 2809,
+      "end": 2818,
+      "value": "Carefully"
+    },
+    {
+      "time": 187667,
+      "type": "sentence",
+      "start": 2820,
+      "end": 2872,
+      "value": "When the tenth acorn balanced perfectly, he grinned."
+    },
+    {
+      "time": 187792,
+      "type": "word",
+      "start": 2820,
+      "end": 2824,
+      "value": "When"
+    },
+    {
+      "time": 187917,
+      "type": "word",
+      "start": 2825,
+      "end": 2828,
+      "value": "the"
+    },
+    {
+      "time": 188004,
+      "type": "word",
+      "start": 2829,
+      "end": 2834,
+      "value": "tenth"
+    },
+    {
+      "time": 188292,
+      "type": "word",
+      "start": 2835,
+      "end": 2840,
+      "value": "acorn"
+    },
+    {
+      "time": 188804,
+      "type": "word",
+      "start": 2841,
+      "end": 2849,
+      "value": "balanced"
+    },
+    {
+      "time": 189229,
+      "type": "word",
+      "start": 2850,
+      "end": 2859,
+      "value": "perfectly"
+    },
+    {
+      "time": 189929,
+      "type": "word",
+      "start": 2861,
+      "end": 2863,
+      "value": "he"
+    },
+    {
+      "time": 190129,
+      "type": "word",
+      "start": 2864,
+      "end": 2871,
+      "value": "grinned"
+    },
+    {
+      "time": 191059,
+      "type": "sentence",
+      "start": 2874,
+      "end": 2878,
+      "value": "Hey!"
+    },
+    {
+      "time": 191184,
+      "type": "word",
+      "start": 2874,
+      "end": 2877,
+      "value": "Hey"
+    },
+    {
+      "time": 192039,
+      "type": "sentence",
+      "start": 2879,
+      "end": 2888,
+      "value": "I did it!"
+    },
+    {
+      "time": 192177,
+      "type": "word",
+      "start": 2879,
+      "end": 2880,
+      "value": "I"
+    },
+    {
+      "time": 192289,
+      "type": "word",
+      "start": 2881,
+      "end": 2884,
+      "value": "did"
+    },
+    {
+      "time": 192539,
+      "type": "word",
+      "start": 2885,
+      "end": 2887,
+      "value": "it"
+    },
+    {
+      "time": 192864,
+      "type": "sentence",
+      "start": 0,
+      "end": 9,
+      "value": "K nodded."
+    },
+    {
+      "time": 192989,
+      "type": "word",
+      "start": 0,
+      "end": 1,
+      "value": "K"
+    },
+    {
+      "time": 193176,
+      "type": "word",
+      "start": 2,
+      "end": 8,
+      "value": "nodded"
+    },
+    {
+      "time": 194144,
+      "type": "sentence",
+      "start": 11,
+      "end": 15,
+      "value": "See?"
+    },
+    {
+      "time": 194331,
+      "type": "word",
+      "start": 11,
+      "end": 14,
+      "value": "See"
+    },
+    {
+      "time": 195086,
+      "type": "sentence",
+      "start": 16,
+      "end": 61,
+      "value": "When your mind is steady, your hands are too."
+    },
+    {
+      "time": 195211,
+      "type": "word",
+      "start": 16,
+      "end": 20,
+      "value": "When"
+    },
+    {
+      "time": 195336,
+      "type": "word",
+      "start": 21,
+      "end": 25,
+      "value": "your"
+    },
+    {
+      "time": 195461,
+      "type": "word",
+      "start": 26,
+      "end": 30,
+      "value": "mind"
+    },
+    {
+      "time": 195724,
+      "type": "word",
+      "start": 31,
+      "end": 33,
+      "value": "is"
+    },
+    {
+      "time": 195836,
+      "type": "word",
+      "start": 34,
+      "end": 40,
+      "value": "steady"
+    },
+    {
+      "time": 196399,
+      "type": "word",
+      "start": 42,
+      "end": 46,
+      "value": "your"
+    },
+    {
+      "time": 196649,
+      "type": "word",
+      "start": 47,
+      "end": 52,
+      "value": "hands"
+    },
+    {
+      "time": 196974,
+      "type": "word",
+      "start": 53,
+      "end": 56,
+      "value": "are"
+    },
+    {
+      "time": 197124,
+      "type": "word",
+      "start": 57,
+      "end": 60,
+      "value": "too"
+    },
+    {
+      "time": 197941,
+      "type": "sentence",
+      "start": 63,
+      "end": 74,
+      "value": "AJ blinked."
+    },
+    {
+      "time": 198129,
+      "type": "word",
+      "start": 63,
+      "end": 65,
+      "value": "AJ"
+    },
+    {
+      "time": 198504,
+      "type": "word",
+      "start": 66,
+      "end": 73,
+      "value": "blinked"
+    },
+    {
+      "time": 199434,
+      "type": "sentence",
+      "start": 76,
+      "end": 83,
+      "value": "That..."
+    },
+    {
+      "time": 199571,
+      "type": "word",
+      "start": 76,
+      "end": 80,
+      "value": "That"
+    },
+    {
+      "time": 200414,
+      "type": "sentence",
+      "start": 84,
+      "end": 94,
+      "value": "felt nice."
+    },
+    {
+      "time": 200539,
+      "type": "word",
+      "start": 84,
+      "end": 88,
+      "value": "felt"
+    },
+    {
+      "time": 200789,
+      "type": "word",
+      "start": 89,
+      "end": 93,
+      "value": "nice"
+    },
+    {
+      "time": 201706,
+      "type": "sentence",
+      "start": 97,
+      "end": 158,
+      "value": "Further ahead, the trees opened to reveal a sparkling stream."
+    },
+    {
+      "time": 201831,
+      "type": "word",
+      "start": 97,
+      "end": 104,
+      "value": "Further"
+    },
+    {
+      "time": 202156,
+      "type": "word",
+      "start": 105,
+      "end": 110,
+      "value": "ahead"
+    },
+    {
+      "time": 202706,
+      "type": "word",
+      "start": 112,
+      "end": 115,
+      "value": "the"
+    },
+    {
+      "time": 202831,
+      "type": "word",
+      "start": 116,
+      "end": 121,
+      "value": "trees"
+    },
+    {
+      "time": 203219,
+      "type": "word",
+      "start": 122,
+      "end": 128,
+      "value": "opened"
+    },
+    {
+      "time": 203544,
+      "type": "word",
+      "start": 129,
+      "end": 131,
+      "value": "to"
+    },
+    {
+      "time": 203644,
+      "type": "word",
+      "start": 132,
+      "end": 138,
+      "value": "reveal"
+    },
+    {
+      "time": 203981,
+      "type": "word",
+      "start": 139,
+      "end": 140,
+      "value": "a"
+    },
+    {
+      "time": 204094,
+      "type": "word",
+      "start": 141,
+      "end": 150,
+      "value": "sparkling"
+    },
+    {
+      "time": 204706,
+      "type": "word",
+      "start": 151,
+      "end": 157,
+      "value": "stream"
+    },
+    {
+      "time": 205661,
+      "type": "sentence",
+      "start": 159,
+      "end": 227,
+      "value": "It twisted and glimmered under the sunlight, murmuring over pebbles."
+    },
+    {
+      "time": 205786,
+      "type": "word",
+      "start": 159,
+      "end": 161,
+      "value": "It"
+    },
+    {
+      "time": 205911,
+      "type": "word",
+      "start": 162,
+      "end": 169,
+      "value": "twisted"
+    },
+    {
+      "time": 206374,
+      "type": "word",
+      "start": 170,
+      "end": 173,
+      "value": "and"
+    },
+    {
+      "time": 206499,
+      "type": "word",
+      "start": 174,
+      "end": 183,
+      "value": "glimmered"
+    },
+    {
+      "time": 206911,
+      "type": "word",
+      "start": 184,
+      "end": 189,
+      "value": "under"
+    },
+    {
+      "time": 207124,
+      "type": "word",
+      "start": 190,
+      "end": 193,
+      "value": "the"
+    },
+    {
+      "time": 207286,
+      "type": "word",
+      "start": 194,
+      "end": 202,
+      "value": "sunlight"
+    },
+    {
+      "time": 207986,
+      "type": "word",
+      "start": 204,
+      "end": 213,
+      "value": "murmuring"
+    },
+    {
+      "time": 208549,
+      "type": "word",
+      "start": 214,
+      "end": 218,
+      "value": "over"
+    },
+    {
+      "time": 208786,
+      "type": "word",
+      "start": 219,
+      "end": 226,
+      "value": "pebbles"
+    },
+    {
+      "time": 209754,
+      "type": "sentence",
+      "start": 228,
+      "end": 259,
+      "value": "AJ knelt beside it and frowned."
+    },
+    {
+      "time": 209941,
+      "type": "word",
+      "start": 228,
+      "end": 230,
+      "value": "AJ"
+    },
+    {
+      "time": 210254,
+      "type": "word",
+      "start": 231,
+      "end": 236,
+      "value": "knelt"
+    },
+    {
+      "time": 210504,
+      "type": "word",
+      "start": 237,
+      "end": 243,
+      "value": "beside"
+    },
+    {
+      "time": 210954,
+      "type": "word",
+      "start": 244,
+      "end": 246,
+      "value": "it"
+    },
+    {
+      "time": 211066,
+      "type": "word",
+      "start": 247,
+      "end": 250,
+      "value": "and"
+    },
+    {
+      "time": 211241,
+      "type": "word",
+      "start": 251,
+      "end": 258,
+      "value": "frowned"
+    },
+    {
+      "time": 212146,
+      "type": "sentence",
+      "start": 261,
+      "end": 279,
+      "value": "How will we cross?"
+    },
+    {
+      "time": 212271,
+      "type": "word",
+      "start": 261,
+      "end": 264,
+      "value": "How"
+    },
+    {
+      "time": 212396,
+      "type": "word",
+      "start": 265,
+      "end": 269,
+      "value": "will"
+    },
+    {
+      "time": 212596,
+      "type": "word",
+      "start": 270,
+      "end": 272,
+      "value": "we"
+    },
+    {
+      "time": 212709,
+      "type": "word",
+      "start": 273,
+      "end": 278,
+      "value": "cross"
+    },
+    {
+      "time": 213626,
+      "type": "sentence",
+      "start": 280,
+      "end": 307,
+      "value": "These rocks are in the way."
+    },
+    {
+      "time": 213751,
+      "type": "word",
+      "start": 280,
+      "end": 285,
+      "value": "These"
+    },
+    {
+      "time": 213939,
+      "type": "word",
+      "start": 286,
+      "end": 291,
+      "value": "rocks"
+    },
+    {
+      "time": 214314,
+      "type": "word",
+      "start": 292,
+      "end": 295,
+      "value": "are"
+    },
+    {
+      "time": 214501,
+      "type": "word",
+      "start": 296,
+      "end": 298,
+      "value": "in"
+    },
+    {
+      "time": 214564,
+      "type": "word",
+      "start": 299,
+      "end": 302,
+      "value": "the"
+    },
+    {
+      "time": 214626,
+      "type": "word",
+      "start": 303,
+      "end": 306,
+      "value": "way"
+    },
+    {
+      "time": 215419,
+      "type": "sentence",
+      "start": 309,
+      "end": 319,
+      "value": "K pointed."
+    },
+    {
+      "time": 215544,
+      "type": "word",
+      "start": 309,
+      "end": 310,
+      "value": "K"
+    },
+    {
+      "time": 215731,
+      "type": "word",
+      "start": 311,
+      "end": 318,
+      "value": "pointed"
+    },
+    {
+      "time": 216774,
+      "type": "sentence",
+      "start": 321,
+      "end": 338,
+      "value": "Watch the stream."
+    },
+    {
+      "time": 216911,
+      "type": "word",
+      "start": 321,
+      "end": 326,
+      "value": "Watch"
+    },
+    {
+      "time": 217224,
+      "type": "word",
+      "start": 327,
+      "end": 330,
+      "value": "the"
+    },
+    {
+      "time": 217336,
+      "type": "word",
+      "start": 331,
+      "end": 337,
+      "value": "stream"
+    },
+    {
+      "time": 218354,
+      "type": "sentence",
+      "start": 340,
+      "end": 431,
+      "value": "AJ watched as the water curled gently around stones, gliding around every block in its way."
+    },
+    {
+      "time": 218541,
+      "type": "word",
+      "start": 340,
+      "end": 342,
+      "value": "AJ"
+    },
+    {
+      "time": 218916,
+      "type": "word",
+      "start": 343,
+      "end": 350,
+      "value": "watched"
+    },
+    {
+      "time": 219291,
+      "type": "word",
+      "start": 351,
+      "end": 353,
+      "value": "as"
+    },
+    {
+      "time": 219416,
+      "type": "word",
+      "start": 354,
+      "end": 357,
+      "value": "the"
+    },
+    {
+      "time": 219554,
+      "type": "word",
+      "start": 358,
+      "end": 363,
+      "value": "water"
+    },
+    {
+      "time": 219866,
+      "type": "word",
+      "start": 364,
+      "end": 370,
+      "value": "curled"
+    },
+    {
+      "time": 220191,
+      "type": "word",
+      "start": 371,
+      "end": 377,
+      "value": "gently"
+    },
+    {
+      "time": 220541,
+      "type": "word",
+      "start": 378,
+      "end": 384,
+      "value": "around"
+    },
+    {
+      "time": 220816,
+      "type": "word",
+      "start": 385,
+      "end": 391,
+      "value": "stones"
+    },
+    {
+      "time": 221479,
+      "type": "word",
+      "start": 393,
+      "end": 400,
+      "value": "gliding"
+    },
+    {
+      "time": 221966,
+      "type": "word",
+      "start": 401,
+      "end": 407,
+      "value": "around"
+    },
+    {
+      "time": 222241,
+      "type": "word",
+      "start": 408,
+      "end": 413,
+      "value": "every"
+    },
+    {
+      "time": 222541,
+      "type": "word",
+      "start": 414,
+      "end": 419,
+      "value": "block"
+    },
+    {
+      "time": 222854,
+      "type": "word",
+      "start": 420,
+      "end": 422,
+      "value": "in"
+    },
+    {
+      "time": 222979,
+      "type": "word",
+      "start": 423,
+      "end": 426,
+      "value": "its"
+    },
+    {
+      "time": 223166,
+      "type": "word",
+      "start": 427,
+      "end": 430,
+      "value": "way"
+    },
+    {
+      "time": 223909,
+      "type": "sentence",
+      "start": 433,
+      "end": 460,
+      "value": "It doesn't fight,\" he said."
+    },
+    {
+      "time": 224034,
+      "type": "word",
+      "start": 433,
+      "end": 435,
+      "value": "It"
+    },
+    {
+      "time": 224159,
+      "type": "word",
+      "start": 436,
+      "end": 443,
+      "value": "doesn't"
+    },
+    {
+      "time": 224471,
+      "type": "word",
+      "start": 444,
+      "end": 449,
+      "value": "fight"
+    },
+    {
+      "time": 224946,
+      "type": "word",
+      "start": 452,
+      "end": 454,
+      "value": "he"
+    },
+    {
+      "time": 225159,
+      "type": "word",
+      "start": 455,
+      "end": 459,
+      "value": "said"
+    },
+    {
+      "time": 226014,
+      "type": "sentence",
+      "start": 462,
+      "end": 471,
+      "value": "It flows."
+    },
+    {
+      "time": 226139,
+      "type": "word",
+      "start": 462,
+      "end": 464,
+      "value": "It"
+    },
+    {
+      "time": 226264,
+      "type": "word",
+      "start": 465,
+      "end": 470,
+      "value": "flows"
+    },
+    {
+      "time": 227231,
+      "type": "sentence",
+      "start": 473,
+      "end": 505,
+      "value": "AJ poked the water with a stick."
+    },
+    {
+      "time": 227419,
+      "type": "word",
+      "start": 473,
+      "end": 475,
+      "value": "AJ"
+    },
+    {
+      "time": 227731,
+      "type": "word",
+      "start": 476,
+      "end": 481,
+      "value": "poked"
+    },
+    {
+      "time": 228044,
+      "type": "word",
+      "start": 482,
+      "end": 485,
+      "value": "the"
+    },
+    {
+      "time": 228119,
+      "type": "word",
+      "start": 486,
+      "end": 491,
+      "value": "water"
+    },
+    {
+      "time": 228431,
+      "type": "word",
+      "start": 492,
+      "end": 496,
+      "value": "with"
+    },
+    {
+      "time": 228544,
+      "type": "word",
+      "start": 497,
+      "end": 498,
+      "value": "a"
+    },
+    {
+      "time": 228669,
+      "type": "word",
+      "start": 499,
+      "end": 504,
+      "value": "stick"
+    },
+    {
+      "time": 229524,
+      "type": "sentence",
+      "start": 507,
+      "end": 512,
+      "value": "So..."
+    },
+    {
+      "time": 229711,
+      "type": "word",
+      "start": 507,
+      "end": 509,
+      "value": "So"
+    },
+    {
+      "time": 230566,
+      "type": "sentence",
+      "start": 513,
+      "end": 561,
+      "value": "when things get stuck, I should flow around too?"
+    },
+    {
+      "time": 230691,
+      "type": "word",
+      "start": 513,
+      "end": 517,
+      "value": "when"
+    },
+    {
+      "time": 230816,
+      "type": "word",
+      "start": 518,
+      "end": 524,
+      "value": "things"
+    },
+    {
+      "time": 231141,
+      "type": "word",
+      "start": 525,
+      "end": 528,
+      "value": "get"
+    },
+    {
+      "time": 231316,
+      "type": "word",
+      "start": 529,
+      "end": 534,
+      "value": "stuck"
+    },
+    {
+      "time": 231941,
+      "type": "word",
+      "start": 536,
+      "end": 537,
+      "value": "I"
+    },
+    {
+      "time": 232129,
+      "type": "word",
+      "start": 538,
+      "end": 544,
+      "value": "should"
+    },
+    {
+      "time": 232291,
+      "type": "word",
+      "start": 545,
+      "end": 549,
+      "value": "flow"
+    },
+    {
+      "time": 232504,
+      "type": "word",
+      "start": 550,
+      "end": 556,
+      "value": "around"
+    },
+    {
+      "time": 232829,
+      "type": "word",
+      "start": 557,
+      "end": 560,
+      "value": "too"
+    },
+    {
+      "time": 233596,
+      "type": "sentence",
+      "start": 563,
+      "end": 572,
+      "value": "K smiled."
+    },
+    {
+      "time": 233696,
+      "type": "word",
+      "start": 563,
+      "end": 564,
+      "value": "K"
+    },
+    {
+      "time": 233934,
+      "type": "word",
+      "start": 565,
+      "end": 571,
+      "value": "smiled"
+    },
+    {
+      "time": 234964,
+      "type": "sentence",
+      "start": 574,
+      "end": 582,
+      "value": "Exactly."
+    },
+    {
+      "time": 235089,
+      "type": "word",
+      "start": 574,
+      "end": 581,
+      "value": "Exactly"
+    },
+    {
+      "time": 236231,
+      "type": "sentence",
+      "start": 583,
+      "end": 651,
+      "value": "Focus isn't just staying still-it's also knowing how to move calmly."
+    },
+    {
+      "time": 236369,
+      "type": "word",
+      "start": 583,
+      "end": 588,
+      "value": "Focus"
+    },
+    {
+      "time": 236806,
+      "type": "word",
+      "start": 589,
+      "end": 594,
+      "value": "isn't"
+    },
+    {
+      "time": 237044,
+      "type": "word",
+      "start": 595,
+      "end": 599,
+      "value": "just"
+    },
+    {
+      "time": 237231,
+      "type": "word",
+      "start": 600,
+      "end": 607,
+      "value": "staying"
+    },
+    {
+      "time": 237606,
+      "type": "word",
+      "start": 608,
+      "end": 618,
+      "value": "still-it's"
+    },
+    {
+      "time": 238069,
+      "type": "word",
+      "start": 619,
+      "end": 623,
+      "value": "also"
+    },
+    {
+      "time": 238369,
+      "type": "word",
+      "start": 624,
+      "end": 631,
+      "value": "knowing"
+    },
+    {
+      "time": 238694,
+      "type": "word",
+      "start": 632,
+      "end": 635,
+      "value": "how"
+    },
+    {
+      "time": 238919,
+      "type": "word",
+      "start": 636,
+      "end": 638,
+      "value": "to"
+    },
+    {
+      "time": 238981,
+      "type": "word",
+      "start": 639,
+      "end": 643,
+      "value": "move"
+    },
+    {
+      "time": 239231,
+      "type": "word",
+      "start": 644,
+      "end": 650,
+      "value": "calmly"
+    },
+    {
+      "time": 240224,
+      "type": "sentence",
+      "start": 653,
+      "end": 751,
+      "value": "They built a small bridge of branches and stepped across, feeling the cool mist touch their faces."
+    },
+    {
+      "time": 240349,
+      "type": "word",
+      "start": 653,
+      "end": 657,
+      "value": "They"
+    },
+    {
+      "time": 240474,
+      "type": "word",
+      "start": 658,
+      "end": 663,
+      "value": "built"
+    },
+    {
+      "time": 240724,
+      "type": "word",
+      "start": 664,
+      "end": 665,
+      "value": "a"
+    },
+    {
+      "time": 240786,
+      "type": "word",
+      "start": 666,
+      "end": 671,
+      "value": "small"
+    },
+    {
+      "time": 241161,
+      "type": "word",
+      "start": 672,
+      "end": 678,
+      "value": "bridge"
+    },
+    {
+      "time": 241411,
+      "type": "word",
+      "start": 679,
+      "end": 681,
+      "value": "of"
+    },
+    {
+      "time": 241474,
+      "type": "word",
+      "start": 682,
+      "end": 690,
+      "value": "branches"
+    },
+    {
+      "time": 241999,
+      "type": "word",
+      "start": 691,
+      "end": 694,
+      "value": "and"
+    },
+    {
+      "time": 242161,
+      "type": "word",
+      "start": 695,
+      "end": 702,
+      "value": "stepped"
+    },
+    {
+      "time": 242486,
+      "type": "word",
+      "start": 703,
+      "end": 709,
+      "value": "across"
+    },
+    {
+      "time": 243011,
+      "type": "word",
+      "start": 711,
+      "end": 718,
+      "value": "feeling"
+    },
+    {
+      "time": 243536,
+      "type": "word",
+      "start": 719,
+      "end": 722,
+      "value": "the"
+    },
+    {
+      "time": 243611,
+      "type": "word",
+      "start": 723,
+      "end": 727,
+      "value": "cool"
+    },
+    {
+      "time": 243861,
+      "type": "word",
+      "start": 728,
+      "end": 732,
+      "value": "mist"
+    },
+    {
+      "time": 244111,
+      "type": "word",
+      "start": 733,
+      "end": 738,
+      "value": "touch"
+    },
+    {
+      "time": 244411,
+      "type": "word",
+      "start": 739,
+      "end": 744,
+      "value": "their"
+    },
+    {
+      "time": 244636,
+      "type": "word",
+      "start": 745,
+      "end": 750,
+      "value": "faces"
+    },
+    {
+      "time": 245841,
+      "type": "sentence",
+      "start": 753,
+      "end": 837,
+      "value": "By the time they reached the old oak tree, golden light filtered through the leaves."
+    },
+    {
+      "time": 245966,
+      "type": "word",
+      "start": 753,
+      "end": 755,
+      "value": "By"
+    },
+    {
+      "time": 246091,
+      "type": "word",
+      "start": 756,
+      "end": 759,
+      "value": "the"
+    },
+    {
+      "time": 246178,
+      "type": "word",
+      "start": 760,
+      "end": 764,
+      "value": "time"
+    },
+    {
+      "time": 246403,
+      "type": "word",
+      "start": 765,
+      "end": 769,
+      "value": "they"
+    },
+    {
+      "time": 246591,
+      "type": "word",
+      "start": 770,
+      "end": 777,
+      "value": "reached"
+    },
+    {
+      "time": 246878,
+      "type": "word",
+      "start": 778,
+      "end": 781,
+      "value": "the"
+    },
+    {
+      "time": 247091,
+      "type": "word",
+      "start": 782,
+      "end": 785,
+      "value": "old"
+    },
+    {
+      "time": 247403,
+      "type": "word",
+      "start": 786,
+      "end": 789,
+      "value": "oak"
+    },
+    {
+      "time": 247603,
+      "type": "word",
+      "start": 790,
+      "end": 794,
+      "value": "tree"
+    },
+    {
+      "time": 248153,
+      "type": "word",
+      "start": 796,
+      "end": 802,
+      "value": "golden"
+    },
+    {
+      "time": 248628,
+      "type": "word",
+      "start": 803,
+      "end": 808,
+      "value": "light"
+    },
+    {
+      "time": 248903,
+      "type": "word",
+      "start": 809,
+      "end": 817,
+      "value": "filtered"
+    },
+    {
+      "time": 249341,
+      "type": "word",
+      "start": 818,
+      "end": 825,
+      "value": "through"
+    },
+    {
+      "time": 249478,
+      "type": "word",
+      "start": 826,
+      "end": 829,
+      "value": "the"
+    },
+    {
+      "time": 249603,
+      "type": "word",
+      "start": 830,
+      "end": 836,
+      "value": "leaves"
+    },
+    {
+      "time": 250508,
+      "type": "sentence",
+      "start": 838,
+      "end": 885,
+      "value": "There, tangled in vines, was the runaway wheel!"
+    },
+    {
+      "time": 250633,
+      "type": "word",
+      "start": 838,
+      "end": 843,
+      "value": "There"
+    },
+    {
+      "time": 251071,
+      "type": "word",
+      "start": 845,
+      "end": 852,
+      "value": "tangled"
+    },
+    {
+      "time": 251571,
+      "type": "word",
+      "start": 853,
+      "end": 855,
+      "value": "in"
+    },
+    {
+      "time": 251758,
+      "type": "word",
+      "start": 856,
+      "end": 861,
+      "value": "vines"
+    },
+    {
+      "time": 252283,
+      "type": "word",
+      "start": 863,
+      "end": 866,
+      "value": "was"
+    },
+    {
+      "time": 252633,
+      "type": "word",
+      "start": 867,
+      "end": 870,
+      "value": "the"
+    },
+    {
+      "time": 252746,
+      "type": "word",
+      "start": 871,
+      "end": 878,
+      "value": "runaway"
+    },
+    {
+      "time": 253146,
+      "type": "word",
+      "start": 879,
+      "end": 884,
+      "value": "wheel"
+    },
+    {
+      "time": 253988,
+      "type": "sentence",
+      "start": 887,
+      "end": 929,
+      "value": "There it is!\" AJ shouted, running forward."
+    },
+    {
+      "time": 254113,
+      "type": "word",
+      "start": 887,
+      "end": 892,
+      "value": "There"
+    },
+    {
+      "time": 254301,
+      "type": "word",
+      "start": 893,
+      "end": 895,
+      "value": "it"
+    },
+    {
+      "time": 254401,
+      "type": "word",
+      "start": 896,
+      "end": 898,
+      "value": "is"
+    },
+    {
+      "time": 254901,
+      "type": "word",
+      "start": 901,
+      "end": 903,
+      "value": "AJ"
+    },
+    {
+      "time": 255238,
+      "type": "word",
+      "start": 904,
+      "end": 911,
+      "value": "shouted"
+    },
+    {
+      "time": 255863,
+      "type": "word",
+      "start": 913,
+      "end": 920,
+      "value": "running"
+    },
+    {
+      "time": 256301,
+      "type": "word",
+      "start": 921,
+      "end": 928,
+      "value": "forward"
+    },
+    {
+      "time": 257218,
+      "type": "sentence",
+      "start": 930,
+      "end": 971,
+      "value": "He pulled hard, but the vines held tight."
+    },
+    {
+      "time": 257343,
+      "type": "word",
+      "start": 930,
+      "end": 932,
+      "value": "He"
+    },
+    {
+      "time": 257468,
+      "type": "word",
+      "start": 933,
+      "end": 939,
+      "value": "pulled"
+    },
+    {
+      "time": 257781,
+      "type": "word",
+      "start": 940,
+      "end": 944,
+      "value": "hard"
+    },
+    {
+      "time": 258256,
+      "type": "word",
+      "start": 946,
+      "end": 949,
+      "value": "but"
+    },
+    {
+      "time": 258418,
+      "type": "word",
+      "start": 950,
+      "end": 953,
+      "value": "the"
+    },
+    {
+      "time": 258531,
+      "type": "word",
+      "start": 954,
+      "end": 959,
+      "value": "vines"
+    },
+    {
+      "time": 258806,
+      "type": "word",
+      "start": 960,
+      "end": 964,
+      "value": "held"
+    },
+    {
+      "time": 259093,
+      "type": "word",
+      "start": 965,
+      "end": 970,
+      "value": "tight"
+    },
+    {
+      "time": 259948,
+      "type": "sentence",
+      "start": 973,
+      "end": 977,
+      "value": "Ugh!"
+    },
+    {
+      "time": 260086,
+      "type": "word",
+      "start": 973,
+      "end": 976,
+      "value": "Ugh"
+    },
+    {
+      "time": 260816,
+      "type": "sentence",
+      "start": 978,
+      "end": 992,
+      "value": "It won't move!"
+    },
+    {
+      "time": 260941,
+      "type": "word",
+      "start": 978,
+      "end": 980,
+      "value": "It"
+    },
+    {
+      "time": 261066,
+      "type": "word",
+      "start": 981,
+      "end": 986,
+      "value": "won't"
+    },
+    {
+      "time": 261316,
+      "type": "word",
+      "start": 987,
+      "end": 991,
+      "value": "move"
+    },
+    {
+      "time": 262233,
+      "type": "sentence",
+      "start": 994,
+      "end": 1010,
+      "value": "K crouched down."
+    },
+    {
+      "time": 262358,
+      "type": "word",
+      "start": 994,
+      "end": 995,
+      "value": "K"
+    },
+    {
+      "time": 262546,
+      "type": "word",
+      "start": 996,
+      "end": 1004,
+      "value": "crouched"
+    },
+    {
+      "time": 262983,
+      "type": "word",
+      "start": 1005,
+      "end": 1009,
+      "value": "down"
+    },
+    {
+      "time": 263876,
+      "type": "sentence",
+      "start": 1012,
+      "end": 1034,
+      "value": "Remember the squirrel?"
+    },
+    {
+      "time": 264001,
+      "type": "word",
+      "start": 1012,
+      "end": 1020,
+      "value": "Remember"
+    },
+    {
+      "time": 264376,
+      "type": "word",
+      "start": 1021,
+      "end": 1024,
+      "value": "the"
+    },
+    {
+      "time": 264501,
+      "type": "word",
+      "start": 1025,
+      "end": 1033,
+      "value": "squirrel"
+    },
+    {
+      "time": 265418,
+      "type": "sentence",
+      "start": 1036,
+      "end": 1055,
+      "value": "AJ stopped tugging."
+    },
+    {
+      "time": 265606,
+      "type": "word",
+      "start": 1036,
+      "end": 1038,
+      "value": "AJ"
+    },
+    {
+      "time": 265918,
+      "type": "word",
+      "start": 1039,
+      "end": 1046,
+      "value": "stopped"
+    },
+    {
+      "time": 266293,
+      "type": "word",
+      "start": 1047,
+      "end": 1054,
+      "value": "tugging"
+    },
+    {
+      "time": 267248,
+      "type": "sentence",
+      "start": 1056,
+      "end": 1121,
+      "value": "He took a slow breath and began to untangle the vines one by one."
+    },
+    {
+      "time": 267373,
+      "type": "word",
+      "start": 1056,
+      "end": 1058,
+      "value": "He"
+    },
+    {
+      "time": 267498,
+      "type": "word",
+      "start": 1059,
+      "end": 1063,
+      "value": "took"
+    },
+    {
+      "time": 267698,
+      "type": "word",
+      "start": 1064,
+      "end": 1065,
+      "value": "a"
+    },
+    {
+      "time": 267811,
+      "type": "word",
+      "start": 1066,
+      "end": 1070,
+      "value": "slow"
+    },
+    {
+      "time": 268086,
+      "type": "word",
+      "start": 1071,
+      "end": 1077,
+      "value": "breath"
+    },
+    {
+      "time": 268386,
+      "type": "word",
+      "start": 1078,
+      "end": 1081,
+      "value": "and"
+    },
+    {
+      "time": 268511,
+      "type": "word",
+      "start": 1082,
+      "end": 1087,
+      "value": "began"
+    },
+    {
+      "time": 268873,
+      "type": "word",
+      "start": 1088,
+      "end": 1090,
+      "value": "to"
+    },
+    {
+      "time": 268998,
+      "type": "word",
+      "start": 1091,
+      "end": 1099,
+      "value": "untangle"
+    },
+    {
+      "time": 269511,
+      "type": "word",
+      "start": 1100,
+      "end": 1103,
+      "value": "the"
+    },
+    {
+      "time": 269636,
+      "type": "word",
+      "start": 1104,
+      "end": 1109,
+      "value": "vines"
+    },
+    {
+      "time": 269998,
+      "type": "word",
+      "start": 1110,
+      "end": 1113,
+      "value": "one"
+    },
+    {
+      "time": 270198,
+      "type": "word",
+      "start": 1114,
+      "end": 1116,
+      "value": "by"
+    },
+    {
+      "time": 270373,
+      "type": "word",
+      "start": 1117,
+      "end": 1120,
+      "value": "one"
+    },
+    {
+      "time": 271241,
+      "type": "sentence",
+      "start": 1122,
+      "end": 1171,
+      "value": "Twisting, loosening, freeing each knot carefully."
+    },
+    {
+      "time": 271366,
+      "type": "word",
+      "start": 1122,
+      "end": 1130,
+      "value": "Twisting"
+    },
+    {
+      "time": 271953,
+      "type": "word",
+      "start": 1132,
+      "end": 1141,
+      "value": "loosening"
+    },
+    {
+      "time": 272803,
+      "type": "word",
+      "start": 1143,
+      "end": 1150,
+      "value": "freeing"
+    },
+    {
+      "time": 273366,
+      "type": "word",
+      "start": 1151,
+      "end": 1155,
+      "value": "each"
+    },
+    {
+      "time": 273628,
+      "type": "word",
+      "start": 1156,
+      "end": 1160,
+      "value": "knot"
+    },
+    {
+      "time": 273878,
+      "type": "word",
+      "start": 1161,
+      "end": 1170,
+      "value": "carefully"
+    },
+    {
+      "time": 274883,
+      "type": "sentence",
+      "start": 1172,
+      "end": 1223,
+      "value": "Finally, with one last pull, the wheel popped free."
+    },
+    {
+      "time": 275021,
+      "type": "word",
+      "start": 1172,
+      "end": 1179,
+      "value": "Finally"
+    },
+    {
+      "time": 275596,
+      "type": "word",
+      "start": 1181,
+      "end": 1185,
+      "value": "with"
+    },
+    {
+      "time": 275883,
+      "type": "word",
+      "start": 1186,
+      "end": 1189,
+      "value": "one"
+    },
+    {
+      "time": 276133,
+      "type": "word",
+      "start": 1190,
+      "end": 1194,
+      "value": "last"
+    },
+    {
+      "time": 276446,
+      "type": "word",
+      "start": 1195,
+      "end": 1199,
+      "value": "pull"
+    },
+    {
+      "time": 276758,
+      "type": "word",
+      "start": 1201,
+      "end": 1204,
+      "value": "the"
+    },
+    {
+      "time": 277021,
+      "type": "word",
+      "start": 1205,
+      "end": 1210,
+      "value": "wheel"
+    },
+    {
+      "time": 277271,
+      "type": "word",
+      "start": 1211,
+      "end": 1217,
+      "value": "popped"
+    },
+    {
+      "time": 277571,
+      "type": "word",
+      "start": 1218,
+      "end": 1222,
+      "value": "free"
+    },
+    {
+      "time": 278413,
+      "type": "sentence",
+      "start": 1225,
+      "end": 1235,
+      "value": "We got it!"
+    },
+    {
+      "time": 278538,
+      "type": "word",
+      "start": 1225,
+      "end": 1227,
+      "value": "We"
+    },
+    {
+      "time": 278713,
+      "type": "word",
+      "start": 1228,
+      "end": 1231,
+      "value": "got"
+    },
+    {
+      "time": 278976,
+      "type": "word",
+      "start": 1232,
+      "end": 1234,
+      "value": "it"
+    },
+    {
+      "time": 279618,
+      "type": "sentence",
+      "start": 1237,
+      "end": 1247,
+      "value": "AJ beamed."
+    },
+    {
+      "time": 279806,
+      "type": "word",
+      "start": 1237,
+      "end": 1239,
+      "value": "AJ"
+    },
+    {
+      "time": 280118,
+      "type": "word",
+      "start": 1240,
+      "end": 1246,
+      "value": "beamed"
+    },
+    {
+      "time": 281048,
+      "type": "sentence",
+      "start": 1248,
+      "end": 1273,
+      "value": "K nodded, eyes twinkling."
+    },
+    {
+      "time": 281173,
+      "type": "word",
+      "start": 1248,
+      "end": 1249,
+      "value": "K"
+    },
+    {
+      "time": 281361,
+      "type": "word",
+      "start": 1250,
+      "end": 1256,
+      "value": "nodded"
+    },
+    {
+      "time": 282048,
+      "type": "word",
+      "start": 1258,
+      "end": 1262,
+      "value": "eyes"
+    },
+    {
+      "time": 282298,
+      "type": "word",
+      "start": 1263,
+      "end": 1272,
+      "value": "twinkling"
+    },
+    {
+      "time": 283316,
+      "type": "sentence",
+      "start": 1275,
+      "end": 1298,
+      "value": "Not just the wheel, AJ."
+    },
+    {
+      "time": 283453,
+      "type": "word",
+      "start": 1275,
+      "end": 1278,
+      "value": "Not"
+    },
+    {
+      "time": 283691,
+      "type": "word",
+      "start": 1279,
+      "end": 1283,
+      "value": "just"
+    },
+    {
+      "time": 283941,
+      "type": "word",
+      "start": 1284,
+      "end": 1287,
+      "value": "the"
+    },
+    {
+      "time": 284028,
+      "type": "word",
+      "start": 1288,
+      "end": 1293,
+      "value": "wheel"
+    },
+    {
+      "time": 284566,
+      "type": "word",
+      "start": 1295,
+      "end": 1297,
+      "value": "AJ"
+    },
+    {
+      "time": 285621,
+      "type": "sentence",
+      "start": 1299,
+      "end": 1320,
+      "value": "You found your focus."
+    },
+    {
+      "time": 285746,
+      "type": "word",
+      "start": 1299,
+      "end": 1302,
+      "value": "You"
+    },
+    {
+      "time": 285871,
+      "type": "word",
+      "start": 1303,
+      "end": 1308,
+      "value": "found"
+    },
+    {
+      "time": 286121,
+      "type": "word",
+      "start": 1309,
+      "end": 1313,
+      "value": "your"
+    },
+    {
+      "time": 286246,
+      "type": "word",
+      "start": 1314,
+      "end": 1319,
+      "value": "focus"
+    },
+    {
+      "time": 287576,
+      "type": "sentence",
+      "start": 1323,
+      "end": 1421,
+      "value": "They carried the wheel back to the hill as the sun dipped low, painting the world orange and gold."
+    },
+    {
+      "time": 287701,
+      "type": "word",
+      "start": 1323,
+      "end": 1327,
+      "value": "They"
+    },
+    {
+      "time": 287813,
+      "type": "word",
+      "start": 1328,
+      "end": 1335,
+      "value": "carried"
+    },
+    {
+      "time": 288151,
+      "type": "word",
+      "start": 1336,
+      "end": 1339,
+      "value": "the"
+    },
+    {
+      "time": 288201,
+      "type": "word",
+      "start": 1340,
+      "end": 1345,
+      "value": "wheel"
+    },
+    {
+      "time": 288451,
+      "type": "word",
+      "start": 1346,
+      "end": 1350,
+      "value": "back"
+    },
+    {
+      "time": 288638,
+      "type": "word",
+      "start": 1351,
+      "end": 1353,
+      "value": "to"
+    },
+    {
+      "time": 288838,
+      "type": "word",
+      "start": 1354,
+      "end": 1357,
+      "value": "the"
+    },
+    {
+      "time": 288888,
+      "type": "word",
+      "start": 1358,
+      "end": 1362,
+      "value": "hill"
+    },
+    {
+      "time": 289201,
+      "type": "word",
+      "start": 1363,
+      "end": 1365,
+      "value": "as"
+    },
+    {
+      "time": 289326,
+      "type": "word",
+      "start": 1366,
+      "end": 1369,
+      "value": "the"
+    },
+    {
+      "time": 289451,
+      "type": "word",
+      "start": 1370,
+      "end": 1373,
+      "value": "sun"
+    },
+    {
+      "time": 289713,
+      "type": "word",
+      "start": 1374,
+      "end": 1380,
+      "value": "dipped"
+    },
+    {
+      "time": 290001,
+      "type": "word",
+      "start": 1381,
+      "end": 1384,
+      "value": "low"
+    },
+    {
+      "time": 290363,
+      "type": "word",
+      "start": 1386,
+      "end": 1394,
+      "value": "painting"
+    },
+    {
+      "time": 290788,
+      "type": "word",
+      "start": 1395,
+      "end": 1398,
+      "value": "the"
+    },
+    {
+      "time": 290888,
+      "type": "word",
+      "start": 1399,
+      "end": 1404,
+      "value": "world"
+    },
+    {
+      "time": 291251,
+      "type": "word",
+      "start": 1405,
+      "end": 1411,
+      "value": "orange"
+    },
+    {
+      "time": 291638,
+      "type": "word",
+      "start": 1412,
+      "end": 1415,
+      "value": "and"
+    },
+    {
+      "time": 291763,
+      "type": "word",
+      "start": 1416,
+      "end": 1420,
+      "value": "gold"
+    },
+    {
+      "time": 292618,
+      "type": "sentence",
+      "start": 1422,
+      "end": 1460,
+      "value": "Most kids had already finished racing."
+    },
+    {
+      "time": 292743,
+      "type": "word",
+      "start": 1422,
+      "end": 1426,
+      "value": "Most"
+    },
+    {
+      "time": 293031,
+      "type": "word",
+      "start": 1427,
+      "end": 1431,
+      "value": "kids"
+    },
+    {
+      "time": 293381,
+      "type": "word",
+      "start": 1432,
+      "end": 1435,
+      "value": "had"
+    },
+    {
+      "time": 293556,
+      "type": "word",
+      "start": 1436,
+      "end": 1443,
+      "value": "already"
+    },
+    {
+      "time": 293868,
+      "type": "word",
+      "start": 1444,
+      "end": 1452,
+      "value": "finished"
+    },
+    {
+      "time": 294243,
+      "type": "word",
+      "start": 1453,
+      "end": 1459,
+      "value": "racing"
+    },
+    {
+      "time": 295236,
+      "type": "sentence",
+      "start": 1461,
+      "end": 1516,
+      "value": "The field was quiet except for the soft rustle of wind."
+    },
+    {
+      "time": 295361,
+      "type": "word",
+      "start": 1461,
+      "end": 1464,
+      "value": "The"
+    },
+    {
+      "time": 295486,
+      "type": "word",
+      "start": 1465,
+      "end": 1470,
+      "value": "field"
+    },
+    {
+      "time": 295736,
+      "type": "word",
+      "start": 1471,
+      "end": 1474,
+      "value": "was"
+    },
+    {
+      "time": 295923,
+      "type": "word",
+      "start": 1475,
+      "end": 1480,
+      "value": "quiet"
+    },
+    {
+      "time": 296298,
+      "type": "word",
+      "start": 1481,
+      "end": 1487,
+      "value": "except"
+    },
+    {
+      "time": 296673,
+      "type": "word",
+      "start": 1488,
+      "end": 1491,
+      "value": "for"
+    },
+    {
+      "time": 296798,
+      "type": "word",
+      "start": 1492,
+      "end": 1495,
+      "value": "the"
+    },
+    {
+      "time": 296911,
+      "type": "word",
+      "start": 1496,
+      "end": 1500,
+      "value": "soft"
+    },
+    {
+      "time": 297323,
+      "type": "word",
+      "start": 1501,
+      "end": 1507,
+      "value": "rustle"
+    },
+    {
+      "time": 297673,
+      "type": "word",
+      "start": 1508,
+      "end": 1510,
+      "value": "of"
+    },
+    {
+      "time": 297748,
+      "type": "word",
+      "start": 1511,
+      "end": 1515,
+      "value": "wind"
+    },
+    {
+      "time": 298628,
+      "type": "sentence",
+      "start": 1518,
+      "end": 1549,
+      "value": "We missed the race,\" AJ sighed."
+    },
+    {
+      "time": 298753,
+      "type": "word",
+      "start": 1518,
+      "end": 1520,
+      "value": "We"
+    },
+    {
+      "time": 298928,
+      "type": "word",
+      "start": 1521,
+      "end": 1527,
+      "value": "missed"
+    },
+    {
+      "time": 299128,
+      "type": "word",
+      "start": 1528,
+      "end": 1531,
+      "value": "the"
+    },
+    {
+      "time": 299253,
+      "type": "word",
+      "start": 1532,
+      "end": 1536,
+      "value": "race"
+    },
+    {
+      "time": 299828,
+      "type": "word",
+      "start": 1539,
+      "end": 1541,
+      "value": "AJ"
+    },
+    {
+      "time": 300191,
+      "type": "word",
+      "start": 1542,
+      "end": 1548,
+      "value": "sighed"
+    },
+    {
+      "time": 301058,
+      "type": "sentence",
+      "start": 1550,
+      "end": 1636,
+      "value": "K put the wheel back in place, tightened the bolt, and said, \"Then let's ride our own."
+    },
+    {
+      "time": 301183,
+      "type": "word",
+      "start": 1550,
+      "end": 1551,
+      "value": "K"
+    },
+    {
+      "time": 301371,
+      "type": "word",
+      "start": 1552,
+      "end": 1555,
+      "value": "put"
+    },
+    {
+      "time": 301633,
+      "type": "word",
+      "start": 1556,
+      "end": 1559,
+      "value": "the"
+    },
+    {
+      "time": 301683,
+      "type": "word",
+      "start": 1560,
+      "end": 1565,
+      "value": "wheel"
+    },
+    {
+      "time": 301971,
+      "type": "word",
+      "start": 1566,
+      "end": 1570,
+      "value": "back"
+    },
+    {
+      "time": 302196,
+      "type": "word",
+      "start": 1571,
+      "end": 1573,
+      "value": "in"
+    },
+    {
+      "time": 302308,
+      "type": "word",
+      "start": 1574,
+      "end": 1579,
+      "value": "place"
+    },
+    {
+      "time": 302908,
+      "type": "word",
+      "start": 1581,
+      "end": 1590,
+      "value": "tightened"
+    },
+    {
+      "time": 303308,
+      "type": "word",
+      "start": 1591,
+      "end": 1594,
+      "value": "the"
+    },
+    {
+      "time": 303371,
+      "type": "word",
+      "start": 1595,
+      "end": 1599,
+      "value": "bolt"
+    },
+    {
+      "time": 303846,
+      "type": "word",
+      "start": 1601,
+      "end": 1604,
+      "value": "and"
+    },
+    {
+      "time": 304058,
+      "type": "word",
+      "start": 1605,
+      "end": 1609,
+      "value": "said"
+    },
+    {
+      "time": 304546,
+      "type": "word",
+      "start": 1612,
+      "end": 1616,
+      "value": "Then"
+    },
+    {
+      "time": 304883,
+      "type": "word",
+      "start": 1617,
+      "end": 1622,
+      "value": "let's"
+    },
+    {
+      "time": 305183,
+      "type": "word",
+      "start": 1623,
+      "end": 1627,
+      "value": "ride"
+    },
+    {
+      "time": 305371,
+      "type": "word",
+      "start": 1628,
+      "end": 1631,
+      "value": "our"
+    },
+    {
+      "time": 305558,
+      "type": "word",
+      "start": 1632,
+      "end": 1635,
+      "value": "own"
+    },
+    {
+      "time": 306363,
+      "type": "sentence",
+      "start": 1638,
+      "end": 1695,
+      "value": "And together, they climbed aboard their repaired chariot."
+    },
+    {
+      "time": 306488,
+      "type": "word",
+      "start": 1638,
+      "end": 1641,
+      "value": "And"
+    },
+    {
+      "time": 306613,
+      "type": "word",
+      "start": 1642,
+      "end": 1650,
+      "value": "together"
+    },
+    {
+      "time": 307201,
+      "type": "word",
+      "start": 1652,
+      "end": 1656,
+      "value": "they"
+    },
+    {
+      "time": 307501,
+      "type": "word",
+      "start": 1657,
+      "end": 1664,
+      "value": "climbed"
+    },
+    {
+      "time": 307851,
+      "type": "word",
+      "start": 1665,
+      "end": 1671,
+      "value": "aboard"
+    },
+    {
+      "time": 308176,
+      "type": "word",
+      "start": 1672,
+      "end": 1677,
+      "value": "their"
+    },
+    {
+      "time": 308301,
+      "type": "word",
+      "start": 1678,
+      "end": 1686,
+      "value": "repaired"
+    },
+    {
+      "time": 308738,
+      "type": "word",
+      "start": 1687,
+      "end": 1694,
+      "value": "chariot"
+    },
+    {
+      "time": 309718,
+      "type": "sentence",
+      "start": 1696,
+      "end": 1732,
+      "value": "They pushed off the hill-and rolled."
+    },
+    {
+      "time": 309843,
+      "type": "word",
+      "start": 1696,
+      "end": 1700,
+      "value": "They"
+    },
+    {
+      "time": 310031,
+      "type": "word",
+      "start": 1701,
+      "end": 1707,
+      "value": "pushed"
+    },
+    {
+      "time": 310343,
+      "type": "word",
+      "start": 1708,
+      "end": 1711,
+      "value": "off"
+    },
+    {
+      "time": 310531,
+      "type": "word",
+      "start": 1712,
+      "end": 1715,
+      "value": "the"
+    },
+    {
+      "time": 310656,
+      "type": "word",
+      "start": 1716,
+      "end": 1724,
+      "value": "hill-and"
+    },
+    {
+      "time": 311031,
+      "type": "word",
+      "start": 1725,
+      "end": 1731,
+      "value": "rolled"
+    },
+    {
+      "time": 311936,
+      "type": "sentence",
+      "start": 1733,
+      "end": 1807,
+      "value": "Down, down, down, wind whooshing past, laughter echoing across the valley."
+    },
+    {
+      "time": 312061,
+      "type": "word",
+      "start": 1733,
+      "end": 1737,
+      "value": "Down"
+    },
+    {
+      "time": 312436,
+      "type": "word",
+      "start": 1739,
+      "end": 1743,
+      "value": "down"
+    },
+    {
+      "time": 312873,
+      "type": "word",
+      "start": 1745,
+      "end": 1749,
+      "value": "down"
+    },
+    {
+      "time": 313248,
+      "type": "word",
+      "start": 1751,
+      "end": 1755,
+      "value": "wind"
+    },
+    {
+      "time": 313561,
+      "type": "word",
+      "start": 1756,
+      "end": 1765,
+      "value": "whooshing"
+    },
+    {
+      "time": 313873,
+      "type": "word",
+      "start": 1766,
+      "end": 1770,
+      "value": "past"
+    },
+    {
+      "time": 314398,
+      "type": "word",
+      "start": 1772,
+      "end": 1780,
+      "value": "laughter"
+    },
+    {
+      "time": 315061,
+      "type": "word",
+      "start": 1781,
+      "end": 1788,
+      "value": "echoing"
+    },
+    {
+      "time": 315423,
+      "type": "word",
+      "start": 1789,
+      "end": 1795,
+      "value": "across"
+    },
+    {
+      "time": 315761,
+      "type": "word",
+      "start": 1796,
+      "end": 1799,
+      "value": "the"
+    },
+    {
+      "time": 315886,
+      "type": "word",
+      "start": 1800,
+      "end": 1806,
+      "value": "valley"
+    },
+    {
+      "time": 316753,
+      "type": "sentence",
+      "start": 1808,
+      "end": 1854,
+      "value": "The chariot's wheels hummed in perfect rhythm."
+    },
+    {
+      "time": 316816,
+      "type": "word",
+      "start": 1808,
+      "end": 1811,
+      "value": "The"
+    },
+    {
+      "time": 316991,
+      "type": "word",
+      "start": 1812,
+      "end": 1821,
+      "value": "chariot's"
+    },
+    {
+      "time": 317441,
+      "type": "word",
+      "start": 1822,
+      "end": 1828,
+      "value": "wheels"
+    },
+    {
+      "time": 317753,
+      "type": "word",
+      "start": 1829,
+      "end": 1835,
+      "value": "hummed"
+    },
+    {
+      "time": 318003,
+      "type": "word",
+      "start": 1836,
+      "end": 1838,
+      "value": "in"
+    },
+    {
+      "time": 318128,
+      "type": "word",
+      "start": 1839,
+      "end": 1846,
+      "value": "perfect"
+    },
+    {
+      "time": 318591,
+      "type": "word",
+      "start": 1847,
+      "end": 1853,
+      "value": "rhythm"
+    },
+    {
+      "time": 319433,
+      "type": "sentence",
+      "start": 1855,
+      "end": 1901,
+      "value": "The world blurred, but AJ's mind stayed still."
+    },
+    {
+      "time": 319558,
+      "type": "word",
+      "start": 1855,
+      "end": 1858,
+      "value": "The"
+    },
+    {
+      "time": 319671,
+      "type": "word",
+      "start": 1859,
+      "end": 1864,
+      "value": "world"
+    },
+    {
+      "time": 319996,
+      "type": "word",
+      "start": 1865,
+      "end": 1872,
+      "value": "blurred"
+    },
+    {
+      "time": 320471,
+      "type": "word",
+      "start": 1874,
+      "end": 1877,
+      "value": "but"
+    },
+    {
+      "time": 320921,
+      "type": "word",
+      "start": 1878,
+      "end": 1882,
+      "value": "AJ's"
+    },
+    {
+      "time": 321371,
+      "type": "word",
+      "start": 1883,
+      "end": 1887,
+      "value": "mind"
+    },
+    {
+      "time": 321671,
+      "type": "word",
+      "start": 1888,
+      "end": 1894,
+      "value": "stayed"
+    },
+    {
+      "time": 321996,
+      "type": "word",
+      "start": 1895,
+      "end": 1900,
+      "value": "still"
+    },
+    {
+      "time": 322888,
+      "type": "sentence",
+      "start": 1902,
+      "end": 1955,
+      "value": "For the first time, he wasn't thinking about winning."
+    },
+    {
+      "time": 323013,
+      "type": "word",
+      "start": 1902,
+      "end": 1905,
+      "value": "For"
+    },
+    {
+      "time": 323126,
+      "type": "word",
+      "start": 1906,
+      "end": 1909,
+      "value": "the"
+    },
+    {
+      "time": 323201,
+      "type": "word",
+      "start": 1910,
+      "end": 1915,
+      "value": "first"
+    },
+    {
+      "time": 323451,
+      "type": "word",
+      "start": 1916,
+      "end": 1920,
+      "value": "time"
+    },
+    {
+      "time": 323926,
+      "type": "word",
+      "start": 1922,
+      "end": 1924,
+      "value": "he"
+    },
+    {
+      "time": 324201,
+      "type": "word",
+      "start": 1925,
+      "end": 1931,
+      "value": "wasn't"
+    },
+    {
+      "time": 324513,
+      "type": "word",
+      "start": 1932,
+      "end": 1940,
+      "value": "thinking"
+    },
+    {
+      "time": 324826,
+      "type": "word",
+      "start": 1941,
+      "end": 1946,
+      "value": "about"
+    },
+    {
+      "time": 325151,
+      "type": "word",
+      "start": 1947,
+      "end": 1954,
+      "value": "winning"
+    },
+    {
+      "time": 326018,
+      "type": "sentence",
+      "start": 1956,
+      "end": 2028,
+      "value": "He was simply being there-feeling the air, the road, the joy of balance."
+    },
+    {
+      "time": 326143,
+      "type": "word",
+      "start": 1956,
+      "end": 1958,
+      "value": "He"
+    },
+    {
+      "time": 326268,
+      "type": "word",
+      "start": 1959,
+      "end": 1962,
+      "value": "was"
+    },
+    {
+      "time": 326393,
+      "type": "word",
+      "start": 1963,
+      "end": 1969,
+      "value": "simply"
+    },
+    {
+      "time": 326731,
+      "type": "word",
+      "start": 1970,
+      "end": 1975,
+      "value": "being"
+    },
+    {
+      "time": 327018,
+      "type": "word",
+      "start": 1976,
+      "end": 1989,
+      "value": "there-feeling"
+    },
+    {
+      "time": 327531,
+      "type": "word",
+      "start": 1990,
+      "end": 1993,
+      "value": "the"
+    },
+    {
+      "time": 327693,
+      "type": "word",
+      "start": 1994,
+      "end": 1997,
+      "value": "air"
+    },
+    {
+      "time": 328143,
+      "type": "word",
+      "start": 1999,
+      "end": 2002,
+      "value": "the"
+    },
+    {
+      "time": 328293,
+      "type": "word",
+      "start": 2003,
+      "end": 2007,
+      "value": "road"
+    },
+    {
+      "time": 328706,
+      "type": "word",
+      "start": 2009,
+      "end": 2012,
+      "value": "the"
+    },
+    {
+      "time": 328968,
+      "type": "word",
+      "start": 2013,
+      "end": 2016,
+      "value": "joy"
+    },
+    {
+      "time": 329206,
+      "type": "word",
+      "start": 2017,
+      "end": 2019,
+      "value": "of"
+    },
+    {
+      "time": 329331,
+      "type": "word",
+      "start": 2020,
+      "end": 2027,
+      "value": "balance"
+    },
+    {
+      "time": 330348,
+      "type": "sentence",
+      "start": 2029,
+      "end": 2086,
+      "value": "At the bottom of the hill, they skidded to a gentle stop."
+    },
+    {
+      "time": 330486,
+      "type": "word",
+      "start": 2029,
+      "end": 2031,
+      "value": "At"
+    },
+    {
+      "time": 330598,
+      "type": "word",
+      "start": 2032,
+      "end": 2035,
+      "value": "the"
+    },
+    {
+      "time": 330661,
+      "type": "word",
+      "start": 2036,
+      "end": 2042,
+      "value": "bottom"
+    },
+    {
+      "time": 331036,
+      "type": "word",
+      "start": 2043,
+      "end": 2045,
+      "value": "of"
+    },
+    {
+      "time": 331161,
+      "type": "word",
+      "start": 2046,
+      "end": 2049,
+      "value": "the"
+    },
+    {
+      "time": 331261,
+      "type": "word",
+      "start": 2050,
+      "end": 2054,
+      "value": "hill"
+    },
+    {
+      "time": 331723,
+      "type": "word",
+      "start": 2056,
+      "end": 2060,
+      "value": "they"
+    },
+    {
+      "time": 332098,
+      "type": "word",
+      "start": 2061,
+      "end": 2068,
+      "value": "skidded"
+    },
+    {
+      "time": 332473,
+      "type": "word",
+      "start": 2069,
+      "end": 2071,
+      "value": "to"
+    },
+    {
+      "time": 332611,
+      "type": "word",
+      "start": 2072,
+      "end": 2073,
+      "value": "a"
+    },
+    {
+      "time": 332673,
+      "type": "word",
+      "start": 2074,
+      "end": 2080,
+      "value": "gentle"
+    },
+    {
+      "time": 333036,
+      "type": "word",
+      "start": 2081,
+      "end": 2085,
+      "value": "stop"
+    },
+    {
+      "time": 333916,
+      "type": "sentence",
+      "start": 2087,
+      "end": 2118,
+      "value": "AJ was smiling so wide it hurt."
+    },
+    {
+      "time": 334103,
+      "type": "word",
+      "start": 2087,
+      "end": 2089,
+      "value": "AJ"
+    },
+    {
+      "time": 334416,
+      "type": "word",
+      "start": 2090,
+      "end": 2093,
+      "value": "was"
+    },
+    {
+      "time": 334603,
+      "type": "word",
+      "start": 2094,
+      "end": 2101,
+      "value": "smiling"
+    },
+    {
+      "time": 335041,
+      "type": "word",
+      "start": 2102,
+      "end": 2104,
+      "value": "so"
+    },
+    {
+      "time": 335228,
+      "type": "word",
+      "start": 2105,
+      "end": 2109,
+      "value": "wide"
+    },
+    {
+      "time": 335478,
+      "type": "word",
+      "start": 2110,
+      "end": 2112,
+      "value": "it"
+    },
+    {
+      "time": 335541,
+      "type": "word",
+      "start": 2113,
+      "end": 2117,
+      "value": "hurt"
+    },
+    {
+      "time": 336371,
+      "type": "sentence",
+      "start": 2120,
+      "end": 2137,
+      "value": "You know what, K?"
+    },
+    {
+      "time": 336496,
+      "type": "word",
+      "start": 2120,
+      "end": 2123,
+      "value": "You"
+    },
+    {
+      "time": 336621,
+      "type": "word",
+      "start": 2124,
+      "end": 2128,
+      "value": "know"
+    },
+    {
+      "time": 336821,
+      "type": "word",
+      "start": 2129,
+      "end": 2133,
+      "value": "what"
+    },
+    {
+      "time": 337121,
+      "type": "word",
+      "start": 2135,
+      "end": 2136,
+      "value": "K"
+    },
+    {
+      "time": 337913,
+      "type": "sentence",
+      "start": 2139,
+      "end": 2159,
+      "value": "he said, breathless."
+    },
+    {
+      "time": 338038,
+      "type": "word",
+      "start": 2139,
+      "end": 2141,
+      "value": "he"
+    },
+    {
+      "time": 338213,
+      "type": "word",
+      "start": 2142,
+      "end": 2146,
+      "value": "said"
+    },
+    {
+      "time": 338626,
+      "type": "word",
+      "start": 2148,
+      "end": 2158,
+      "value": "breathless"
+    },
+    {
+      "time": 339781,
+      "type": "sentence",
+      "start": 2161,
+      "end": 2186,
+      "value": "We didn't win the race..."
+    },
+    {
+      "time": 339906,
+      "type": "word",
+      "start": 2161,
+      "end": 2163,
+      "value": "We"
+    },
+    {
+      "time": 340031,
+      "type": "word",
+      "start": 2164,
+      "end": 2170,
+      "value": "didn't"
+    },
+    {
+      "time": 340281,
+      "type": "word",
+      "start": 2171,
+      "end": 2174,
+      "value": "win"
+    },
+    {
+      "time": 340468,
+      "type": "word",
+      "start": 2175,
+      "end": 2178,
+      "value": "the"
+    },
+    {
+      "time": 340593,
+      "type": "word",
+      "start": 2179,
+      "end": 2183,
+      "value": "race"
+    },
+    {
+      "time": 341448,
+      "type": "sentence",
+      "start": 2187,
+      "end": 2224,
+      "value": "but I think I found something better."
+    },
+    {
+      "time": 341573,
+      "type": "word",
+      "start": 2187,
+      "end": 2190,
+      "value": "but"
+    },
+    {
+      "time": 341698,
+      "type": "word",
+      "start": 2191,
+      "end": 2192,
+      "value": "I"
+    },
+    {
+      "time": 341761,
+      "type": "word",
+      "start": 2193,
+      "end": 2198,
+      "value": "think"
+    },
+    {
+      "time": 342023,
+      "type": "word",
+      "start": 2199,
+      "end": 2200,
+      "value": "I"
+    },
+    {
+      "time": 342073,
+      "type": "word",
+      "start": 2201,
+      "end": 2206,
+      "value": "found"
+    },
+    {
+      "time": 342386,
+      "type": "word",
+      "start": 2207,
+      "end": 2216,
+      "value": "something"
+    },
+    {
+      "time": 342698,
+      "type": "word",
+      "start": 2217,
+      "end": 2223,
+      "value": "better"
+    },
+    {
+      "time": 343591,
+      "type": "sentence",
+      "start": 2226,
+      "end": 2264,
+      "value": "K leaned back, his eyes calm and kind."
+    },
+    {
+      "time": 343716,
+      "type": "word",
+      "start": 2226,
+      "end": 2227,
+      "value": "K"
+    },
+    {
+      "time": 343903,
+      "type": "word",
+      "start": 2228,
+      "end": 2234,
+      "value": "leaned"
+    },
+    {
+      "time": 344216,
+      "type": "word",
+      "start": 2235,
+      "end": 2239,
+      "value": "back"
+    },
+    {
+      "time": 344628,
+      "type": "word",
+      "start": 2241,
+      "end": 2244,
+      "value": "his"
+    },
+    {
+      "time": 345053,
+      "type": "word",
+      "start": 2245,
+      "end": 2249,
+      "value": "eyes"
+    },
+    {
+      "time": 345266,
+      "type": "word",
+      "start": 2250,
+      "end": 2254,
+      "value": "calm"
+    },
+    {
+      "time": 345528,
+      "type": "word",
+      "start": 2255,
+      "end": 2258,
+      "value": "and"
+    },
+    {
+      "time": 345716,
+      "type": "word",
+      "start": 2259,
+      "end": 2263,
+      "value": "kind"
+    },
+    {
+      "time": 346546,
+      "type": "sentence",
+      "start": 2266,
+      "end": 2277,
+      "value": "Your focus?"
+    },
+    {
+      "time": 346671,
+      "type": "word",
+      "start": 2266,
+      "end": 2270,
+      "value": "Your"
+    },
+    {
+      "time": 346846,
+      "type": "word",
+      "start": 2271,
+      "end": 2276,
+      "value": "focus"
+    },
+    {
+      "time": 347813,
+      "type": "sentence",
+      "start": 2279,
+      "end": 2289,
+      "value": "AJ nodded."
+    },
+    {
+      "time": 348001,
+      "type": "word",
+      "start": 2279,
+      "end": 2281,
+      "value": "AJ"
+    },
+    {
+      "time": 348376,
+      "type": "word",
+      "start": 2282,
+      "end": 2288,
+      "value": "nodded"
+    },
+    {
+      "time": 349243,
+      "type": "sentence",
+      "start": 2291,
+      "end": 2296,
+      "value": "Yeah."
+    },
+    {
+      "time": 349431,
+      "type": "word",
+      "start": 2291,
+      "end": 2295,
+      "value": "Yeah"
+    },
+    {
+      "time": 350236,
+      "type": "sentence",
+      "start": 2297,
+      "end": 2306,
+      "value": "My focus."
+    },
+    {
+      "time": 350361,
+      "type": "word",
+      "start": 2297,
+      "end": 2299,
+      "value": "My"
+    },
+    {
+      "time": 350611,
+      "type": "word",
+      "start": 2300,
+      "end": 2305,
+      "value": "focus"
+    },
+    {
+      "time": 351703,
+      "type": "sentence",
+      "start": 2307,
+      "end": 2333,
+      "value": "And maybe my patience too."
+    },
+    {
+      "time": 351828,
+      "type": "word",
+      "start": 2307,
+      "end": 2310,
+      "value": "And"
+    },
+    {
+      "time": 351953,
+      "type": "word",
+      "start": 2311,
+      "end": 2316,
+      "value": "maybe"
+    },
+    {
+      "time": 352203,
+      "type": "word",
+      "start": 2317,
+      "end": 2319,
+      "value": "my"
+    },
+    {
+      "time": 352391,
+      "type": "word",
+      "start": 2320,
+      "end": 2328,
+      "value": "patience"
+    },
+    {
+      "time": 352853,
+      "type": "word",
+      "start": 2329,
+      "end": 2332,
+      "value": "too"
+    },
+    {
+      "time": 353683,
+      "type": "sentence",
+      "start": 2335,
+      "end": 2352,
+      "value": "K laughed softly."
+    },
+    {
+      "time": 353808,
+      "type": "word",
+      "start": 2335,
+      "end": 2336,
+      "value": "K"
+    },
+    {
+      "time": 353996,
+      "type": "word",
+      "start": 2337,
+      "end": 2344,
+      "value": "laughed"
+    },
+    {
+      "time": 354396,
+      "type": "word",
+      "start": 2345,
+      "end": 2351,
+      "value": "softly"
+    },
+    {
+      "time": 355451,
+      "type": "sentence",
+      "start": 2354,
+      "end": 2378,
+      "value": "Then you've already won."
+    },
+    {
+      "time": 355576,
+      "type": "word",
+      "start": 2354,
+      "end": 2358,
+      "value": "Then"
+    },
+    {
+      "time": 355701,
+      "type": "word",
+      "start": 2359,
+      "end": 2365,
+      "value": "you've"
+    },
+    {
+      "time": 355901,
+      "type": "word",
+      "start": 2366,
+      "end": 2373,
+      "value": "already"
+    },
+    {
+      "time": 356288,
+      "type": "word",
+      "start": 2374,
+      "end": 2377,
+      "value": "won"
+    },
+    {
+      "time": 357131,
+      "type": "sentence",
+      "start": 2380,
+      "end": 2518,
+      "value": "Above them, the sun set behind the forest they had journeyed through-the squirrel, the stream, the oak tree all glowing in the last light."
+    },
+    {
+      "time": 357256,
+      "type": "word",
+      "start": 2380,
+      "end": 2385,
+      "value": "Above"
+    },
+    {
+      "time": 357581,
+      "type": "word",
+      "start": 2386,
+      "end": 2390,
+      "value": "them"
+    },
+    {
+      "time": 357968,
+      "type": "word",
+      "start": 2392,
+      "end": 2395,
+      "value": "the"
+    },
+    {
+      "time": 358193,
+      "type": "word",
+      "start": 2396,
+      "end": 2399,
+      "value": "sun"
+    },
+    {
+      "time": 358506,
+      "type": "word",
+      "start": 2400,
+      "end": 2403,
+      "value": "set"
+    },
+    {
+      "time": 358718,
+      "type": "word",
+      "start": 2404,
+      "end": 2410,
+      "value": "behind"
+    },
+    {
+      "time": 359068,
+      "type": "word",
+      "start": 2411,
+      "end": 2414,
+      "value": "the"
+    },
+    {
+      "time": 359218,
+      "type": "word",
+      "start": 2415,
+      "end": 2421,
+      "value": "forest"
+    },
+    {
+      "time": 359568,
+      "type": "word",
+      "start": 2422,
+      "end": 2426,
+      "value": "they"
+    },
+    {
+      "time": 359693,
+      "type": "word",
+      "start": 2427,
+      "end": 2430,
+      "value": "had"
+    },
+    {
+      "time": 359881,
+      "type": "word",
+      "start": 2431,
+      "end": 2440,
+      "value": "journeyed"
+    },
+    {
+      "time": 360256,
+      "type": "word",
+      "start": 2441,
+      "end": 2452,
+      "value": "through-the"
+    },
+    {
+      "time": 360568,
+      "type": "word",
+      "start": 2453,
+      "end": 2461,
+      "value": "squirrel"
+    },
+    {
+      "time": 361131,
+      "type": "word",
+      "start": 2463,
+      "end": 2466,
+      "value": "the"
+    },
+    {
+      "time": 361381,
+      "type": "word",
+      "start": 2467,
+      "end": 2473,
+      "value": "stream"
+    },
+    {
+      "time": 361943,
+      "type": "word",
+      "start": 2475,
+      "end": 2478,
+      "value": "the"
+    },
+    {
+      "time": 362281,
+      "type": "word",
+      "start": 2479,
+      "end": 2482,
+      "value": "oak"
+    },
+    {
+      "time": 362443,
+      "type": "word",
+      "start": 2483,
+      "end": 2487,
+      "value": "tree"
+    },
+    {
+      "time": 362881,
+      "type": "word",
+      "start": 2488,
+      "end": 2491,
+      "value": "all"
+    },
+    {
+      "time": 363068,
+      "type": "word",
+      "start": 2492,
+      "end": 2499,
+      "value": "glowing"
+    },
+    {
+      "time": 363443,
+      "type": "word",
+      "start": 2500,
+      "end": 2502,
+      "value": "in"
+    },
+    {
+      "time": 363531,
+      "type": "word",
+      "start": 2503,
+      "end": 2506,
+      "value": "the"
+    },
+    {
+      "time": 363631,
+      "type": "word",
+      "start": 2507,
+      "end": 2511,
+      "value": "last"
+    },
+    {
+      "time": 363956,
+      "type": "word",
+      "start": 2512,
+      "end": 2517,
+      "value": "light"
+    },
+    {
+      "time": 364848,
+      "type": "sentence",
+      "start": 2519,
+      "end": 2628,
+      "value": "And somewhere deep inside AJ's heart, a small golden wheel began to spin-not on the chariot, but in his mind."
+    },
+    {
+      "time": 364973,
+      "type": "word",
+      "start": 2519,
+      "end": 2522,
+      "value": "And"
+    },
+    {
+      "time": 365098,
+      "type": "word",
+      "start": 2523,
+      "end": 2532,
+      "value": "somewhere"
+    },
+    {
+      "time": 365473,
+      "type": "word",
+      "start": 2533,
+      "end": 2537,
+      "value": "deep"
+    },
+    {
+      "time": 365723,
+      "type": "word",
+      "start": 2538,
+      "end": 2544,
+      "value": "inside"
+    },
+    {
+      "time": 366223,
+      "type": "word",
+      "start": 2545,
+      "end": 2549,
+      "value": "AJ's"
+    },
+    {
+      "time": 366723,
+      "type": "word",
+      "start": 2550,
+      "end": 2555,
+      "value": "heart"
+    },
+    {
+      "time": 367123,
+      "type": "word",
+      "start": 2557,
+      "end": 2558,
+      "value": "a"
+    },
+    {
+      "time": 367361,
+      "type": "word",
+      "start": 2559,
+      "end": 2564,
+      "value": "small"
+    },
+    {
+      "time": 367736,
+      "type": "word",
+      "start": 2565,
+      "end": 2571,
+      "value": "golden"
+    },
+    {
+      "time": 368061,
+      "type": "word",
+      "start": 2572,
+      "end": 2577,
+      "value": "wheel"
+    },
+    {
+      "time": 368223,
+      "type": "word",
+      "start": 2578,
+      "end": 2583,
+      "value": "began"
+    },
+    {
+      "time": 368536,
+      "type": "word",
+      "start": 2584,
+      "end": 2586,
+      "value": "to"
+    },
+    {
+      "time": 368673,
+      "type": "word",
+      "start": 2587,
+      "end": 2595,
+      "value": "spin-not"
+    },
+    {
+      "time": 369161,
+      "type": "word",
+      "start": 2596,
+      "end": 2598,
+      "value": "on"
+    },
+    {
+      "time": 369261,
+      "type": "word",
+      "start": 2599,
+      "end": 2602,
+      "value": "the"
+    },
+    {
+      "time": 369411,
+      "type": "word",
+      "start": 2603,
+      "end": 2610,
+      "value": "chariot"
+    },
+    {
+      "time": 369923,
+      "type": "word",
+      "start": 2612,
+      "end": 2615,
+      "value": "but"
+    },
+    {
+      "time": 370223,
+      "type": "word",
+      "start": 2616,
+      "end": 2618,
+      "value": "in"
+    },
+    {
+      "time": 370311,
+      "type": "word",
+      "start": 2619,
+      "end": 2622,
+      "value": "his"
+    },
+    {
+      "time": 370473,
+      "type": "word",
+      "start": 2623,
+      "end": 2627,
+      "value": "mind"
+    },
+    {
+      "time": 371353,
+      "type": "sentence",
+      "start": 2629,
+      "end": 2674,
+      "value": "It was the wheel of focus, steady and strong."
+    },
+    {
+      "time": 371478,
+      "type": "word",
+      "start": 2629,
+      "end": 2631,
+      "value": "It"
+    },
+    {
+      "time": 371603,
+      "type": "word",
+      "start": 2632,
+      "end": 2635,
+      "value": "was"
+    },
+    {
+      "time": 371803,
+      "type": "word",
+      "start": 2636,
+      "end": 2639,
+      "value": "the"
+    },
+    {
+      "time": 371853,
+      "type": "word",
+      "start": 2640,
+      "end": 2645,
+      "value": "wheel"
+    },
+    {
+      "time": 372166,
+      "type": "word",
+      "start": 2646,
+      "end": 2648,
+      "value": "of"
+    },
+    {
+      "time": 372266,
+      "type": "word",
+      "start": 2649,
+      "end": 2654,
+      "value": "focus"
+    },
+    {
+      "time": 372841,
+      "type": "word",
+      "start": 2656,
+      "end": 2662,
+      "value": "steady"
+    },
+    {
+      "time": 373391,
+      "type": "word",
+      "start": 2663,
+      "end": 2666,
+      "value": "and"
+    },
+    {
+      "time": 373541,
+      "type": "word",
+      "start": 2667,
+      "end": 2673,
+      "value": "strong"
+    },
+    {
+      "time": 374508,
+      "type": "sentence",
+      "start": 2675,
+      "end": 2774,
+      "value": "And that night, as stars sprinkled the sky, AJ whispered before sleep, \"Tomorrow, I'll build again."
+    },
+    {
+      "time": 374633,
+      "type": "word",
+      "start": 2675,
+      "end": 2678,
+      "value": "And"
+    },
+    {
+      "time": 374758,
+      "type": "word",
+      "start": 2679,
+      "end": 2683,
+      "value": "that"
+    },
+    {
+      "time": 374958,
+      "type": "word",
+      "start": 2684,
+      "end": 2689,
+      "value": "night"
+    },
+    {
+      "time": 375508,
+      "type": "word",
+      "start": 2691,
+      "end": 2693,
+      "value": "as"
+    },
+    {
+      "time": 375708,
+      "type": "word",
+      "start": 2694,
+      "end": 2699,
+      "value": "stars"
+    },
+    {
+      "time": 376071,
+      "type": "word",
+      "start": 2700,
+      "end": 2709,
+      "value": "sprinkled"
+    },
+    {
+      "time": 376446,
+      "type": "word",
+      "start": 2710,
+      "end": 2713,
+      "value": "the"
+    },
+    {
+      "time": 376596,
+      "type": "word",
+      "start": 2714,
+      "end": 2717,
+      "value": "sky"
+    },
+    {
+      "time": 377146,
+      "type": "word",
+      "start": 2719,
+      "end": 2721,
+      "value": "AJ"
+    },
+    {
+      "time": 377633,
+      "type": "word",
+      "start": 2722,
+      "end": 2731,
+      "value": "whispered"
+    },
+    {
+      "time": 378008,
+      "type": "word",
+      "start": 2732,
+      "end": 2738,
+      "value": "before"
+    },
+    {
+      "time": 378396,
+      "type": "word",
+      "start": 2739,
+      "end": 2744,
+      "value": "sleep"
+    },
+    {
+      "time": 378821,
+      "type": "word",
+      "start": 2747,
+      "end": 2755,
+      "value": "Tomorrow"
+    },
+    {
+      "time": 379458,
+      "type": "word",
+      "start": 2757,
+      "end": 2761,
+      "value": "I'll"
+    },
+    {
+      "time": 379696,
+      "type": "word",
+      "start": 2762,
+      "end": 2767,
+      "value": "build"
+    },
+    {
+      "time": 379971,
+      "type": "word",
+      "start": 2768,
+      "end": 2773,
+      "value": "again"
+    },
+    {
+      "time": 380851,
+      "type": "sentence",
+      "start": 2775,
+      "end": 2803,
+      "value": "But this time, I'll go slow."
+    },
+    {
+      "time": 380951,
+      "type": "word",
+      "start": 2775,
+      "end": 2778,
+      "value": "But"
+    },
+    {
+      "time": 381101,
+      "type": "word",
+      "start": 2779,
+      "end": 2783,
+      "value": "this"
+    },
+    {
+      "time": 381301,
+      "type": "word",
+      "start": 2784,
+      "end": 2788,
+      "value": "time"
+    },
+    {
+      "time": 381851,
+      "type": "word",
+      "start": 2790,
+      "end": 2794,
+      "value": "I'll"
+    },
+    {
+      "time": 381976,
+      "type": "word",
+      "start": 2795,
+      "end": 2797,
+      "value": "go"
+    },
+    {
+      "time": 382163,
+      "type": "word",
+      "start": 2798,
+      "end": 2802,
+      "value": "slow"
+    }
+  ]
+}
