@@ -429,7 +429,7 @@ npx expo start  # Start with cache clear: npx expo start -c
 ## Future Enhancements
 
 - [ ] User authentication and accounts
-- [ ] Database integration (PostgreSQL/MongoDB)
+- [ ] Database integration (MongoDB)
 - [ ] Parent dashboard with progress tracking
 - [ ] More stories and challenges
 - [ ] Offline mode with local caching
@@ -462,25 +462,13 @@ Please ensure:
 - Use `.env.example` as a template for other developers
 - Keep dependencies updated for security patches
 
-## License
-
-[Add your license here - e.g., MIT, Apache 2.0, etc.]
-
 ## Credits
 
-- **Stories:** [Add author credits]
 - **Voice Narration:** AWS Polly (Joanna voice, neural engine)
 - **AI Assistant:** Google Gemini 2.5 Flash
 - **UI Framework:** React Native + Expo
 - **Icons:** Ionicons
 - **Mascot:** Thinkaroo the Kangaroo
-
-## Support
-
-For questions, issues, or feature requests:
-- Open an issue on GitHub
-- [Add contact email or Discord]
-- [Add documentation website if available]
 
 ---
 

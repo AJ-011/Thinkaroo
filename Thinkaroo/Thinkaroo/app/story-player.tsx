@@ -315,7 +315,7 @@ export default function StoryPlayerScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#e3f2fd',
+    backgroundColor: '#E5E5E5',
   },
   scrollContent: {
     padding: 20,
@@ -420,7 +420,7 @@ const styles = StyleSheet.create({
   },
   nextButton: {
     marginTop: 20,
-    backgroundColor: '#e57373',
+    backgroundColor: '#ECA72C',
     paddingVertical: 15,
     paddingHorizontal: 40,
     borderRadius: 30,

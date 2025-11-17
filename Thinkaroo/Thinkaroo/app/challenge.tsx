@@ -28,6 +28,7 @@ import {
   CHAT_ENDPOINT,
   SESSIONS_ENDPOINT,
 } from '../constants/api';
+import { useDemoAuth } from '../contexts/AuthContext';
 
 type Message = {
   role: 'user' | 'model';
@@ -41,7 +42,7 @@ type StoryNarrative = {
 
 type Challenge = {
   id: string;
-  order: number;
+  order_index: number;
   title: string;
   summary?: string;
   steps: string[];
@@ -64,13 +65,16 @@ type StoryWithChallenges = {
 
 type Session = {
   id: string;
-  storyId: string;
-  userId: string | null;
-  currentChallengeIndex: number;
+  story_id: string;
+  child_profile_id: string;
+  current_challenge_index: number;
   completedChallenges: string[];
   status: 'in_progress' | 'completed';
-  createdAt: string;
-  updatedAt: string;
+  started_at: string;
+  completed_at: string | null;
+  last_activity_at: string;
+  created_at: string;
+  updated_at: string;
 };
 
 type SessionResponse = {
@@ -78,11 +82,10 @@ type SessionResponse = {
   story: StoryWithChallenges;
 };
 
-const DEMO_USER_ID = 'demo-user';
-
 export default function ChallengeScreen() {
   const router = useRouter();
   const { storyId } = useLocalSearchParams<{ storyId?: string }>();
+  const { childProfile } = useDemoAuth();
   const scrollViewRef = useRef<ScrollView>(null);
   const insets = useSafeAreaInsets();
 
@@ -99,33 +102,38 @@ export default function ChallengeScreen() {
 
   const orderedChallenges = useMemo(() => {
     if (!story) return [];
-    return [...story.challenges].sort((a, b) => a.order - b.order);
+    return [...story.challenges].sort((a, b) => a.order_index - b.order_index);
   }, [story]);
 
   const currentChallenge = useMemo(() => {
+    console.log('orderedChallenges:', orderedChallenges.length, 'viewingIndex:', viewingChallengeIndex);
     if (!orderedChallenges.length) {
+      console.log('No ordered challenges!');
       return undefined;
     }
     if (
       viewingChallengeIndex < 0 ||
       viewingChallengeIndex >= orderedChallenges.length
     ) {
+      console.log('Index out of bounds, returning first challenge');
       return orderedChallenges[0];
     }
-    return orderedChallenges[viewingChallengeIndex];
+    const challenge = orderedChallenges[viewingChallengeIndex];
+    console.log('Current challenge:', challenge?.title);
+    return challenge;
   }, [orderedChallenges, viewingChallengeIndex]);
 
   const totalChallenges = orderedChallenges.length;
   const sessionCompleted =
     (session && session.status === 'completed') ||
-    (!!session && session.currentChallengeIndex >= totalChallenges);
+    (!!session && session.current_challenge_index >= totalChallenges);
   const showCompletionScreen = sessionCompleted && !isReviewMode;
   const canGoPrevious = viewingChallengeIndex > 0;
   const canGoNext = viewingChallengeIndex < totalChallenges - 1;
   const isViewingCurrent =
     session != null &&
     !sessionCompleted &&
-    viewingChallengeIndex === session.currentChallengeIndex;
+    viewingChallengeIndex === session.current_challenge_index;
   const completedCount = session ? session.completedChallenges.length : 0;
   const hasMessages = messages.length > 0 || isThinking;
 
@@ -148,7 +156,7 @@ export default function ChallengeScreen() {
         },
         body: JSON.stringify({
           storyId,
-          userId: DEMO_USER_ID,
+          childProfileId: childProfile?.id,
         }),
       });
 
@@ -157,6 +165,9 @@ export default function ChallengeScreen() {
       }
 
       const data: SessionResponse = await response.json();
+      console.log('Session data:', JSON.stringify(data.session, null, 2));
+      console.log('Story data:', JSON.stringify(data.story, null, 2));
+      console.log('Challenges count:', data.story?.challenges?.length);
       setSession(data.session);
       setStory(data.story);
     } catch (error) {
@@ -187,7 +198,7 @@ useEffect(() => {
     const targetIndex = sessionCompleted
       ? maxIndex
       : Math.min(
-          Math.max(session.currentChallengeIndex, 0),
+          Math.max(session.current_challenge_index, 0),
           maxIndex
         );
     setViewingChallengeIndex(targetIndex);
@@ -268,12 +279,12 @@ useEffect(() => {
     }
 
     if (!isViewingCurrent) {
-      setViewingChallengeIndex(session.currentChallengeIndex);
+      setViewingChallengeIndex(session.current_challenge_index);
       return;
     }
 
     const isFinalChallenge =
-      session.currentChallengeIndex >= totalChallenges - 1;
+      session.current_challenge_index >= totalChallenges - 1;
 
     setIsAdvancing(true);
 
@@ -287,7 +298,7 @@ useEffect(() => {
           completedChallengeId: currentChallenge.id,
           currentChallengeIndex: isFinalChallenge
             ? totalChallenges
-            : session.currentChallengeIndex + 1,
+            : session.current_challenge_index + 1,
           status: isFinalChallenge ? 'completed' : 'in_progress',
         }),
       });
@@ -601,14 +612,14 @@ useEffect(() => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#e3f2fd',
+    backgroundColor: '#E5E5E5',
     paddingHorizontal: 16,
   },
   loadingContainer: {
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#e3f2fd',
+    backgroundColor: '#E5E5E5',
     paddingHorizontal: 24,
   },
   loadingText: {
@@ -619,7 +630,7 @@ const styles = StyleSheet.create({
   },
   completedContainer: {
     flex: 1,
-    backgroundColor: '#e3f2fd',
+    backgroundColor: '#E5E5E5',
     paddingHorizontal: 24,
     paddingBottom: 40,
     justifyContent: 'center',
@@ -685,8 +696,8 @@ const styles = StyleSheet.create({
     borderWidth: 2,
   },
   challengeProgressBoxCompleted: {
-    backgroundColor: '#4caf50',
-    borderColor: '#4caf50',
+    backgroundColor: '#ECA72C',
+    borderColor: '#ECA72C',
   },
   challengeProgressBoxEmpty: {
     backgroundColor: 'transparent',
@@ -773,7 +784,7 @@ const styles = StyleSheet.create({
     width: 28,
     height: 28,
     borderRadius: 14,
-    backgroundColor: '#e57373',
+    backgroundColor: '#ECA72C',
     alignItems: 'center',
     justifyContent: 'center',
     marginRight: 12,
@@ -865,7 +876,7 @@ const styles = StyleSheet.create({
   inputContainer: {
     paddingHorizontal: 4,
     paddingTop: 0,
-    backgroundColor: '#e3f2fd',
+    backgroundColor: '#E5E5E5',
   },
   inputWrapper: {
     flexDirection: 'row',
@@ -906,7 +917,7 @@ const styles = StyleSheet.create({
   },
   primaryButton: {
     marginTop: 16,
-    backgroundColor: '#e57373',
+    backgroundColor: '#ECA72C',
     paddingVertical: 14,
     borderRadius: 28,
     alignItems: 'center',
@@ -926,7 +937,7 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   reviewButton: {
-    backgroundColor: '#3b82f6',
+    backgroundColor: '#ECA72C',
     marginBottom: 12,
   },
   completedTitle: {

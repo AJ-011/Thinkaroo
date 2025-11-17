@@ -1,7 +1,7 @@
 // app/story-selection.tsx
 
-import { Link } from 'expo-router';
-import React, { useEffect, useState } from 'react';
+import { Link, useFocusEffect } from 'expo-router';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
@@ -13,6 +13,7 @@ import {
 } from 'react-native';
 
 import { STORIES_ENDPOINT, SESSIONS_ENDPOINT } from '../constants/api';
+import { useAuth } from '../contexts/AuthContext';
 
 type ChallengeSummary = {
   id: string;
@@ -67,77 +68,74 @@ const FALLBACK_STORIES: StorySummary[] = [
 ];
 
 export default function StorySelectionScreen() {
+  const { childProfile } = useAuth();
   const [stories, setStories] = useState<StorySummary[]>([]);
   const [progress, setProgress] = useState<StoryProgress>({});
   const [isLoading, setIsLoading] = useState(true);
 
-  useEffect(() => {
-    let isMounted = true;
+  const loadData = useCallback(async () => {
+    try {
+      setIsLoading(true);
 
-    const loadData = async () => {
-      try {
-        setIsLoading(true);
-
-        // Fetch stories
-        const storiesResponse = await fetch(STORIES_ENDPOINT);
-        if (!storiesResponse.ok) {
-          throw new Error('Failed to fetch stories');
-        }
-        const storiesData = await storiesResponse.json();
-        if (!isMounted) {
-          return;
-        }
-        const serverStories: StorySummary[] = Array.isArray(storiesData.stories)
-          ? storiesData.stories
-          : [];
-        const finalStories = serverStories.length > 0 ? serverStories : FALLBACK_STORIES;
-        setStories(finalStories);
-
-        // Fetch progress for each story
-        const progressMap: StoryProgress = {};
-        await Promise.all(
-          finalStories.map(async (story) => {
-            try {
-              const sessionResponse = await fetch(SESSIONS_ENDPOINT, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ storyId: story.id, userId: 'demo-user' }),
-              });
-              if (sessionResponse.ok) {
-                const sessionData = await sessionResponse.json();
-                progressMap[story.id] = sessionData.session?.completedChallenges || [];
-              }
-            } catch (err) {
-              console.warn(`Failed to fetch session for ${story.id}:`, err);
-              progressMap[story.id] = [];
-            }
-          })
-        );
-
-        if (isMounted) {
-          setProgress(progressMap);
-        }
-      } catch (error) {
-        console.warn('Falling back to local story list:', error);
-        if (isMounted) {
-          setStories(FALLBACK_STORIES);
-          Alert.alert(
-            'Offline mode',
-            'Could not reach the story library. Showing local stories instead.'
-          );
-        }
-      } finally {
-        if (isMounted) {
-          setIsLoading(false);
-        }
+      // Fetch stories
+      const storiesResponse = await fetch(STORIES_ENDPOINT);
+      if (!storiesResponse.ok) {
+        throw new Error('Failed to fetch stories');
       }
-    };
+      const storiesData = await storiesResponse.json();
+      const serverStories: StorySummary[] = Array.isArray(storiesData.stories)
+        ? storiesData.stories
+        : [];
+      const finalStories = serverStories.length > 0 ? serverStories : FALLBACK_STORIES;
+      setStories(finalStories);
 
+      // Fetch progress for each story
+      const progressMap: StoryProgress = {};
+      await Promise.all(
+        finalStories.map(async (story) => {
+          try {
+            const sessionResponse = await fetch(SESSIONS_ENDPOINT, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ storyId: story.id, childProfileId: childProfile?.id }),
+            });
+            if (sessionResponse.ok) {
+              const sessionData = await sessionResponse.json();
+              console.log(`Progress for ${story.id}:`, sessionData.session?.completedChallenges);
+              progressMap[story.id] = sessionData.session?.completedChallenges || [];
+            }
+          } catch (err) {
+            console.warn(`Failed to fetch session for ${story.id}:`, err);
+            progressMap[story.id] = [];
+          }
+        })
+      );
+
+      setProgress(progressMap);
+    } catch (error) {
+      console.warn('Falling back to local story list:', error);
+      setStories(FALLBACK_STORIES);
+      Alert.alert(
+        'Offline mode',
+        'Could not reach the story library. Showing local stories instead.'
+      );
+    } finally {
+      setIsLoading(false);
+    }
+  }, [childProfile]);
+
+  // Load data on mount
+  useEffect(() => {
     loadData();
-    return () => {
-      isMounted = false;
-    };
-  }, []);
+  }, [loadData]);
+
+  // Reload progress when screen comes into focus
+  useFocusEffect(
+    useCallback(() => {
+      console.log('Story selection screen focused - reloading progress');
+      loadData();
+    }, [loadData])
+  );
 
   return (
     <View style={styles.container}>
@@ -195,7 +193,7 @@ export default function StorySelectionScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#e3f2fd',
+    backgroundColor: '#E5E5E5',
     paddingHorizontal: 16,
     paddingTop: 32,
   },
@@ -262,8 +260,8 @@ const styles = StyleSheet.create({
     borderWidth: 2,
   },
   progressBoxCompleted: {
-    backgroundColor: '#4caf50',
-    borderColor: '#4caf50',
+    backgroundColor: '#ECA72C',
+    borderColor: '#ECA72C',
   },
   progressBoxEmpty: {
     backgroundColor: 'transparent',
