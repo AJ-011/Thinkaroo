@@ -42,11 +42,24 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const signIn = async (email: string, password: string) => {
+    console.log('📧 SignIn called with email:', email);
+    console.log('🔐 Calling Supabase auth.signInWithPassword...');
+
     const { data, error } = await supabase.auth.signInWithPassword({
       email,
       password,
     });
-    if (error) throw error;
+
+    console.log('📬 Supabase response received');
+    console.log('Data:', data);
+    console.log('Error:', error);
+
+    if (error) {
+      console.error('❌ Supabase auth error:', error);
+      throw error;
+    }
+
+    console.log('✅ Setting user state');
     setUser(data.user);
   };
 

@@ -32,7 +32,11 @@ export default function LoginScreen() {
       // Navigation will be handled by the auth state change
       router.replace('/child-selection');
     } catch (error: any) {
-      Alert.alert('Login Failed', error.message || 'Invalid email or password.');
+      console.error('Login error details:', error);
+      Alert.alert(
+        'Login Failed',
+        error.message || error.toString() || 'Invalid email or password.'
+      );
     } finally {
       setLoading(false);
     }
@@ -41,10 +45,16 @@ export default function LoginScreen() {
   const handleDemoLogin = async () => {
     setLoading(true);
     try {
+      console.log('🔑 Attempting demo login...');
       await signIn('demo@thinkaroo.app', 'demo@thinkaroo.app');
+      console.log('✅ Demo login successful');
       router.replace('/child-selection');
     } catch (error: any) {
-      Alert.alert('Demo Login Failed', error.message);
+      console.error('❌ Demo login error:', error);
+      Alert.alert(
+        'Demo Login Failed',
+        `Error: ${error.message || error.toString()}\n\nPlease check the console for details.`
+      );
     } finally {
       setLoading(false);
     }

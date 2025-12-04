@@ -16,8 +16,7 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.yourname.thinkaroo",
-      "edgeToEdgeEnabled": true
+      "package": "com.yourname.thinkaroo"
     },
     "web": {
       "bundler": "metro",
@@ -43,7 +42,9 @@
       "router": {},
       "eas": {
         "projectId": "feff2cc5-b023-455e-96b5-be28f45abde1"
-      }
+      },
+      "supabaseUrl": "https://ypknomuegrvogazhiwqq.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlwa25vbXVlZ3J2b2dhemhpd3FxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjMxNjQwNzIsImV4cCI6MjA3ODc0MDA3Mn0.lXybzHw2fy2sFKxKsZ06a8waEIIOb9WvFqu4o91nwvU"
     }
   }
 }
